@@ -1,6 +1,6 @@
 # Lael — Creative Portfolio
 
-> **Kumpulan Karya dan Cerita Lael — a little corner of my creative world.**
+**Kumpulan Karya dan Cerita Lael — a little corner of my creative world.**
 
 Welcome to my little corner of the internet.
 

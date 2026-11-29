@@ -1,0 +1,2419 @@
+/* ==========================================================================
+   LAEL'S DERBY — Retro Horse Racing × Scrapbook Arcade Game Styles
+   Palette:
+   - Sage Green:    #96BA7B
+   - Cream:         #F3F5E8
+   - Deep Red:      #AF1F24
+   - Butter Yellow: #F4D35E
+   - Terracotta:    #C98266
+   - Dark Slate:    #232720
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Derby Section Container & Paper Stage
+   -------------------------------------------------------------------------- */
+.derby-section {
+  position: relative;
+  background-color: var(--color-nav-bg, #f3f5e8);
+  padding: clamp(2.75rem, 5vh, 4rem) clamp(1rem, 3.5vw, 2.5rem);
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Scrapbook Background Accents */
+.derby-bg-decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.derby-bg-tape {
+  position: absolute;
+  width: 140px;
+  height: 36px;
+  background: rgba(244, 211, 94, 0.45);
+  border: 1px dashed rgba(175, 31, 36, 0.3);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.derby-bg-tape--top-left {
+  top: 24px;
+  left: 20px;
+  transform: rotate(-12deg);
+}
+
+.derby-bg-tape--top-right {
+  top: 30px;
+  right: 25px;
+  transform: rotate(15deg);
+}
+
+.derby-bg-stamp {
+  position: absolute;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #af1f24;
+  border: 2px dashed #af1f24;
+  border-radius: 6px;
+  padding: 4px 10px;
+  opacity: 0.35;
+  letter-spacing: 0.1em;
+}
+
+.derby-bg-stamp--1 {
+  bottom: 40px;
+  left: 30px;
+  transform: rotate(-8deg);
+}
+
+.derby-bg-stamp--2 {
+  bottom: 50px;
+  right: 40px;
+  transform: rotate(10deg);
+}
+
+/* Master Game Wrapper (Arcade Poster Card — normalized desktop scale with generous breathing room) */
+.derby-game-frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: min(840px, 92vw);
+  margin: 0 auto;
+  background-color: #fffdf7;
+  border: 4.5px solid #af1f24;
+  border-radius: 24px;
+  box-shadow: 0 18px 46px rgba(35, 39, 32, 0.16), 0 4px 12px rgba(175, 31, 36, 0.14);
+  padding: clamp(1rem, 2vw, 1.5rem);
+  box-sizing: border-box;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Scalloped Paper Header Border */
+.derby-frame-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2.5px dashed #96ba7b;
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.9rem;
+  gap: 0.85rem;
+}
+
+.derby-badge-event {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f4d35e;
+  color: #af1f24;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 2px solid #af1f24;
+  box-shadow: 0 2px 0 #af1f24;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.derby-audio-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f3f5e8;
+  border: 2px solid #232720;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #232720;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 0 #232720;
+}
+
+.derby-audio-toggle:hover {
+  background: #f4d35e;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 0 #232720;
+}
+
+.derby-audio-toggle:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 #232720;
+}
+
+/* --------------------------------------------------------------------------
+   Screen Containers & Transitions
+   -------------------------------------------------------------------------- */
+.derby-screen {
+  display: none;
+  animation: derbyFadeIn 0.35s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+}
+
+.derby-screen.is-active {
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes derbyFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.985) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Common Screen Typography */
+.derby-screen-title {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(1.45rem, 2.3vw, 2.05rem);
+  font-weight: 800;
+  color: #af1f24;
+  text-align: center;
+  margin: 0;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-shadow: 2px 2px 0 #f4d35e;
+}
+
+.derby-screen-subtitle {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: clamp(0.74rem, 1.05vw, 0.86rem);
+  font-weight: 700;
+  color: #96ba7b;
+  text-align: center;
+  margin: 0.25rem 0 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   SCREEN 1: Welcome Poster / Main Menu
+   -------------------------------------------------------------------------- */
+.derby-menu-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0.5rem 0.5rem 0.75rem;
+  position: relative;
+}
+
+.derby-poster-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background-color: #af1f24;
+  color: #ffffff;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  box-shadow: 0 3px 10px rgba(175, 31, 36, 0.22);
+  margin-bottom: 0.7rem;
+}
+
+.derby-hero-illustration {
+  width: min(215px, 60%);
+  height: auto;
+  margin: 0.5rem auto;
+  filter: drop-shadow(0 10px 18px rgba(175, 31, 36, 0.16));
+  animation: derbyHorseHeroBounce 3s ease-in-out infinite;
+}
+
+@keyframes derbyHorseHeroBounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-1.5deg);
+  }
+}
+
+.derby-menu-features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 0.85rem;
+  margin: 0.7rem 0 1.05rem;
+}
+
+.derby-menu-feat-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #232720;
+  background-color: #f3f5e8;
+  border: 1.5px solid #96ba7b;
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+/* Retro Vintage Buttons */
+.derby-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(0.84rem, 1.15vw, 0.96rem);
+  font-weight: 800;
+  padding: 9px clamp(18px, 2.4vw, 24px);
+  border-radius: 999px;
+  border: 3px solid #232720;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: all 0.18s cubic-bezier(0.2, 0.9, 0.3, 1);
+  box-shadow: 0 4px 0 #232720, 0 6px 12px rgba(0, 0, 0, 0.1);
+  user-select: none;
+}
+
+.derby-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #232720, 0 12px 20px rgba(0, 0, 0, 0.18);
+}
+
+.derby-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #232720, 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.derby-btn-primary {
+  background-color: #f4d35e;
+  color: #af1f24;
+}
+
+.derby-btn-primary:hover {
+  background-color: #fce179;
+}
+
+.derby-btn-secondary {
+  background-color: #f3f5e8;
+  color: #232720;
+}
+
+.derby-btn-secondary:hover {
+  background-color: #ffffff;
+}
+
+.derby-btn-danger {
+  background-color: #af1f24;
+  color: #ffffff;
+}
+
+.derby-btn-danger:hover {
+  background-color: #c4272d;
+}
+
+/* --------------------------------------------------------------------------
+   SCREEN 2: Choose Your Horse & Jockey Setup
+   -------------------------------------------------------------------------- */
+.derby-select-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Jockey Name Input Card */
+.derby-jockey-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  background-color: #f3f5e8;
+  border: 2px dashed #96ba7b;
+  border-radius: 14px;
+  padding: 0.55rem 1rem;
+  margin: 0 auto;
+  max-width: 480px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.derby-jockey-label {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #af1f24;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+}
+
+.derby-jockey-input {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #232720;
+  background-color: #ffffff;
+  border: 2px solid #232720;
+  border-radius: 10px;
+  padding: 5px 12px;
+  outline: none;
+  min-width: 165px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.derby-jockey-input:focus {
+  border-color: #af1f24;
+  box-shadow: 0 0 0 3px rgba(244, 211, 94, 0.65);
+}
+
+/* Horse Grid (4 Cards) */
+.derby-horses-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.derby-horse-card {
+  position: relative;
+  background-color: #ffffff;
+  border: 3px solid #232720;
+  border-radius: 16px;
+  padding: 0.75rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
+  box-shadow: 0 5px 0 #232720;
+  box-sizing: border-box;
+}
+
+.derby-horse-card:hover {
+  transform: translateY(-6px) rotate(-1deg);
+  box-shadow: 0 10px 0 #232720, 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.derby-horse-card.is-selected {
+  background-color: #fffdec;
+  border-color: #af1f24;
+  box-shadow: 0 8px 0 #af1f24, 0 0 0 4px #f4d35e;
+  transform: translateY(-4px) scale(1.02);
+}
+
+.derby-horse-card-badge {
+  position: absolute;
+  top: -12px;
+  right: -6px;
+  background-color: #f4d35e;
+  color: #af1f24;
+  border: 2px solid #af1f24;
+  border-radius: 999px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  display: none;
+  transform: rotate(6deg);
+}
+
+.derby-horse-card.is-selected .derby-horse-card-badge {
+  display: block;
+}
+
+.derby-card-avatar-wrap {
+  width: 100%;
+  max-width: 92px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.35rem;
+}
+
+.derby-card-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.derby-card-name {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #af1f24;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.derby-card-tag {
+  display: inline-block;
+  background-color: #f3f5e8;
+  color: #96ba7b;
+  border: 1px solid #96ba7b;
+  border-radius: 6px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.62rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  margin: 3px 0 5px;
+  text-transform: uppercase;
+}
+
+.derby-card-desc {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #555e50;
+  line-height: 1.32;
+  margin: 0 0 0.5rem;
+  min-height: 32px;
+}
+
+/* Stat Meters */
+.derby-card-stats {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-top: 1px dashed rgba(35, 39, 32, 0.15);
+  padding-top: 0.5rem;
+}
+
+.derby-stat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #232720;
+}
+
+.derby-stat-bar {
+  flex: 1;
+  height: 7px;
+  background-color: #e5e8db;
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.derby-stat-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.derby-stat-fill--speed {
+  background-color: #af1f24;
+}
+
+.derby-stat-fill--stamina {
+  background-color: #96ba7b;
+}
+
+.derby-select-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   SCREEN 3: The 2D Horizontal Horse Race
+   -------------------------------------------------------------------------- */
+.derby-race-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+/* HUD Top Header: Position, Timer, Stamina Bar */
+.derby-race-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.85rem;
+  background: #232720;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 0.5rem 0.85rem;
+  border: 2px solid #232720;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.derby-hud-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.derby-hud-label {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: #f4d35e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.derby-hud-value {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 1rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.derby-hud-rank {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #af1f24;
+  color: #ffffff;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.85rem;
+  font-weight: 800;
+  border: 1.5px solid #f4d35e;
+}
+
+/* Stamina Gauge in HUD */
+.derby-stamina-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 180px;
+}
+
+.derby-stamina-meter {
+  flex: 1;
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  overflow: hidden;
+  position: relative;
+}
+
+.derby-stamina-bar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #96ba7b, #f4d35e);
+  border-radius: 999px;
+  transition: width 0.08s linear, background-color 0.2s ease;
+}
+
+.derby-stamina-bar.is-low {
+  background: #af1f24 !important;
+  animation: derbyPulse 0.4s infinite alternate;
+}
+
+@keyframes derbyPulse {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+/* The Horizontal 2D Racecourse Arena */
+.derby-arena {
+  position: relative;
+  width: 100%;
+  background: #739d5b;
+  border: 4px solid #232720;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: inset 0 3px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Top Wood Rail Fence */
+.derby-fence-rail {
+  width: 100%;
+  height: 16px;
+  background: repeating-linear-gradient(
+    90deg,
+    #ffffff 0px,
+    #ffffff 18px,
+    #d9e2cf 18px,
+    #d9e2cf 22px
+  );
+  border-bottom: 2px solid #4a6c38;
+}
+
+.derby-fence-rail--bottom {
+  border-bottom: none;
+  border-top: 2px solid #4a6c38;
+}
+
+/* Track Lanes Wrapper */
+.derby-lanes {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-right: 68px; /* Finish line buffer */
+  box-sizing: border-box;
+}
+
+/* Single Horizontal Lane */
+.derby-lane {
+  position: relative;
+  height: 58px;
+  display: flex;
+  align-items: stretch;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.35);
+  box-sizing: border-box;
+}
+
+.derby-lane:nth-child(even) {
+  background: rgba(0, 0, 0, 0.035);
+}
+
+.derby-lane:last-child {
+  border-bottom: none;
+}
+
+/* Left Starting Gate Stall Column */
+.derby-lane-stall {
+  width: clamp(96px, 16vw, 136px);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  background: linear-gradient(90deg, #51723e 0%, #5d8247 100%);
+  border-right: 3px solid #232720;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.18);
+  z-index: 12;
+  box-sizing: border-box;
+}
+
+.derby-stall-badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #f4d35e;
+  color: #af1f24;
+  border: 1.5px solid #232720;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.7rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.derby-stall-name {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: clamp(0.68rem, 1.2vw, 0.78rem);
+  font-weight: 700;
+  color: #f3f5e8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Open Turf Running Area */
+.derby-lane-turf {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+/* Finish Line Checkered Banner on Right */
+.derby-finish-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 60px;
+  width: 16px;
+  z-index: 6;
+  background: repeating-linear-gradient(
+    0deg,
+    #ffffff 0px,
+    #ffffff 10px,
+    #af1f24 10px,
+    #af1f24 20px
+  );
+  border-left: 2px solid #232720;
+  border-right: 2px solid #232720;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.derby-finish-flag {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #f4d35e;
+  color: #af1f24;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border: 1.5px solid #af1f24;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   Horse Sprite & Animated Galloping Mechanics
+   -------------------------------------------------------------------------- */
+.derby-racer {
+  position: absolute;
+  left: 0%;
+  height: 50px;
+  width: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: transform 0.05s linear;
+  will-change: left, transform;
+}
+
+/* "YOU" Player Marker */
+.derby-player-marker {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #f4d35e;
+  color: #af1f24;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.6rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1.5px solid #af1f24;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  white-space: nowrap;
+  animation: derbyMarkerBounce 0.7s infinite alternate ease-in-out;
+  pointer-events: none;
+}
+
+@keyframes derbyMarkerBounce {
+  from { transform: translateX(-50%) translateY(0); }
+  to { transform: translateX(-50%) translateY(-3px); }
+}
+
+/* Dust Puff Particle behind running horse */
+.derby-dust-puff {
+  position: absolute;
+  bottom: 4px;
+  left: -8px;
+  width: 14px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  filter: blur(1px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.derby-racer.is-sprinting .derby-dust-puff {
+  animation: derbyDustCloud 0.25s infinite linear;
+}
+
+@keyframes derbyDustCloud {
+  0% {
+    opacity: 0.8;
+    transform: scale(0.6) translate(0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.6) translate(-14px, -6px);
+  }
+}
+
+/* SVG Horse Galloping Keyframes */
+.derby-horse-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Body Gallop Bounce */
+.derby-horse-body {
+  transform-origin: 50% 60%;
+  animation: derbyGallopBody 0.38s infinite ease-in-out;
+}
+
+.derby-racer.is-sprinting .derby-horse-body {
+  animation-duration: 0.22s;
+}
+
+.derby-racer.is-tired .derby-horse-body {
+  animation-duration: 0.65s;
+}
+
+@keyframes derbyGallopBody {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-3.5px) rotate(-3deg); }
+  50% { transform: translateY(-1px) rotate(1deg); }
+  75% { transform: translateY(-5px) rotate(-2deg); }
+}
+
+/* Front & Back Legs Articulation */
+.derby-leg-front {
+  transform-origin: 50px 38px;
+  animation: derbyLegFront 0.38s infinite ease-in-out;
+}
+
+.derby-racer.is-sprinting .derby-leg-front {
+  animation-duration: 0.22s;
+}
+
+.derby-racer.is-tired .derby-leg-front {
+  animation-duration: 0.65s;
+}
+
+@keyframes derbyLegFront {
+  0% { transform: rotate(-24deg); }
+  50% { transform: rotate(34deg); }
+  100% { transform: rotate(-24deg); }
+}
+
+.derby-leg-back {
+  transform-origin: 22px 36px;
+  animation: derbyLegBack 0.38s infinite ease-in-out;
+}
+
+.derby-racer.is-sprinting .derby-leg-back {
+  animation-duration: 0.22s;
+}
+
+.derby-racer.is-tired .derby-leg-back {
+  animation-duration: 0.65s;
+}
+
+@keyframes derbyLegBack {
+  0% { transform: rotate(32deg); }
+  50% { transform: rotate(-28deg); }
+  100% { transform: rotate(32deg); }
+}
+
+/* Tail & Mane Flutter */
+.derby-tail {
+  transform-origin: 14px 28px;
+  animation: derbyTailSway 0.38s infinite ease-in-out;
+}
+
+.derby-racer.is-sprinting .derby-tail {
+  animation-duration: 0.22s;
+}
+
+@keyframes derbyTailSway {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(18deg); }
+}
+
+.derby-mane {
+  transform-origin: 46px 20px;
+  animation: derbyManeFlutter 0.38s infinite ease-in-out;
+}
+
+@keyframes derbyManeFlutter {
+  0%, 100% { transform: skewX(0deg); }
+  50% { transform: skewX(-10deg); }
+}
+
+/* --------------------------------------------------------------------------
+   Race Controls Bar (Desktop & Mobile)
+   -------------------------------------------------------------------------- */
+.derby-race-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.85rem;
+  background: #f3f5e8;
+  border: 2px dashed #96ba7b;
+  border-radius: 14px;
+  padding: 0.5rem 0.85rem;
+  margin-top: 0.2rem;
+}
+
+.derby-controls-hint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #232720;
+}
+
+.derby-keycap {
+  display: inline-block;
+  background-color: #ffffff;
+  border: 2px solid #232720;
+  border-radius: 6px;
+  padding: 2px 7px;
+  box-shadow: 0 2px 0 #232720;
+  font-weight: 800;
+  color: #af1f24;
+}
+
+/* Big Arcade Tap / Click Acceleration Button */
+.derby-accel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: linear-gradient(180deg, #f4d35e 0%, #e2be3c 100%);
+  color: #af1f24;
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.98rem;
+  font-weight: 800;
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 2.5px solid #232720;
+  box-shadow: 0 3px 0 #232720, 0 5px 10px rgba(0, 0, 0, 0.14);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all 0.08s ease;
+  user-select: none;
+}
+
+.derby-accel-btn:active,
+.derby-accel-btn.is-pressed {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #232720, 0 2px 4px rgba(0, 0, 0, 0.1);
+  background: #f8dc6d;
+}
+
+/* Countdown Overlay */
+.derby-countdown-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(35, 39, 32, 0.65);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.derby-countdown-overlay.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.derby-countdown-number {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(3.5rem, 10vw, 6.5rem);
+  font-weight: 900;
+  color: #f4d35e;
+  text-shadow: 4px 4px 0 #af1f24, 0 8px 24px rgba(0, 0, 0, 0.4);
+  animation: derbyCountZoom 0.9s infinite ease-out;
+}
+
+@keyframes derbyCountZoom {
+  0% { transform: scale(0.6); opacity: 0; }
+  40% { transform: scale(1.15); opacity: 1; }
+  80% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.3); opacity: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   SCREEN 4: Race Results (Winner's Certificate & Ticket)
+   -------------------------------------------------------------------------- */
+.derby-results-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.derby-certificate {
+  position: relative;
+  background: #ffffff;
+  border: 3.5px solid #af1f24;
+  border-radius: 18px;
+  padding: clamp(1rem, 2.2vw, 1.4rem);
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.derby-certificate::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1.5px dashed #96ba7b;
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+.derby-winner-headline {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 800;
+  color: #af1f24;
+  margin: 0.2rem 0 0.45rem;
+  letter-spacing: -0.01em;
+}
+
+.derby-winner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f4d35e;
+  color: #af1f24;
+  border: 2px solid #af1f24;
+  border-radius: 999px;
+  padding: 4px 16px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.75rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+/* Results Leaderboard Table */
+.derby-leaderboard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 1rem 0 1.25rem;
+}
+
+.derby-rank-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3f5e8;
+  border: 2px solid #232720;
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #232720;
+  box-shadow: 0 3px 0 #232720;
+  transition: transform 0.2s;
+}
+
+.derby-rank-row.is-player {
+  background: #fffdec;
+  border-color: #af1f24;
+  box-shadow: 0 3px 0 #af1f24, 0 0 0 2px #f4d35e;
+}
+
+.derby-rank-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.derby-rank-pos {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #ffffff;
+  background-color: #232720;
+}
+
+.derby-rank-pos--1 { background-color: #f4d35e; color: #af1f24; border: 1.5px solid #af1f24; }
+.derby-rank-pos--2 { background-color: #c0c0c0; }
+.derby-rank-pos--3 { background-color: #cd7f32; }
+
+.derby-rank-name {
+  font-weight: 800;
+  color: #232720;
+}
+
+.derby-rank-row.is-player .derby-rank-name {
+  color: #af1f24;
+}
+
+.derby-rank-player-tag {
+  display: inline-block;
+  background: #af1f24;
+  color: #ffffff;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+
+.derby-rank-time {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #555e50;
+}
+
+.derby-results-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Confetti Canvas Overlay */
+.derby-confetti-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Layout & Mobile Breakpoints
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 900px) {
+  .derby-horses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .derby-section {
+    padding: 0.75rem 0;
+    overflow-x: hidden;
+  }
+
+  .derby-game-frame {
+    padding: 0.75rem 0.65rem;
+    border-width: 3.5px;
+    border-radius: 18px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .derby-frame-banner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .derby-badge-event {
+    font-size: 0.65rem;
+    padding: 3px 8px;
+  }
+
+  .derby-audio-toggle {
+    font-size: 0.65rem;
+    padding: 3px 8px;
+  }
+
+  .derby-screen-title {
+    font-size: 1.75rem;
+  }
+
+  .derby-screen-subtitle {
+    font-size: 0.75rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .derby-horses-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+  }
+
+  .derby-horse-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0.65rem 0.5rem;
+  }
+
+  .derby-card-avatar-wrap {
+    width: 100%;
+    max-width: 78px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 0.35rem;
+  }
+
+  .derby-card-name {
+    font-size: 1.05rem;
+  }
+
+  .derby-card-tag {
+    font-size: 0.58rem;
+    padding: 1px 4px;
+    margin: 2px 0 4px;
+  }
+
+  .derby-card-desc {
+    font-size: 0.65rem;
+    line-height: 1.25;
+    min-height: 48px;
+    margin-bottom: 0.5rem;
+  }
+
+  .derby-stat-row {
+    font-size: 0.58rem;
+  }
+
+  .derby-race-hud {
+    padding: 0.5rem 0.65rem;
+    gap: 0.5rem;
+  }
+
+  .derby-hud-label {
+    font-size: 0.6rem;
+  }
+
+  .derby-hud-value {
+    font-size: 0.95rem;
+  }
+
+  .derby-stamina-wrap {
+    min-width: 120px;
+    flex: 1;
+  }
+
+  .derby-lane {
+    height: 58px;
+  }
+
+  .derby-lane-stall {
+    width: 76px;
+    padding: 0 6px;
+    gap: 5px;
+  }
+
+  .derby-stall-badge {
+    width: 18px;
+    height: 18px;
+    font-size: 0.6rem;
+  }
+
+  .derby-stall-name {
+    font-size: 0.62rem;
+  }
+
+  .derby-racer {
+    height: 52px;
+    width: 60px;
+  }
+
+  .derby-lanes {
+    padding-right: 48px;
+  }
+
+  .derby-finish-line {
+    right: 40px;
+    width: 12px;
+  }
+
+  .derby-finish-flag {
+    font-size: 0.55rem;
+    padding: 1px 4px;
+    top: -20px;
+  }
+
+  .derby-race-controls {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.65rem;
+  }
+
+  .derby-controls-hint {
+    font-size: 0.68rem;
+    justify-content: center;
+  }
+
+  .derby-accel-btn {
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 11px 20px;
+  }
+
+  .derby-certificate {
+    padding: 1rem 0.75rem;
+  }
+
+  .derby-rank-row {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+}
+
+/* ==========================================================================
+   TROPHY PROGRESSION, KANDANG KUDAKU, & SPECIAL ABILITIES SYSTEM
+   ========================================================================== */
+
+/* Main Menu & Header Trophy Pill */
+.derby-trophy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f4d35e;
+  color: #af1f24;
+  border: 2px solid #232720;
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.75rem;
+  font-weight: 800;
+  box-shadow: 0 2px 0 #232720;
+}
+
+.derby-menu-trophy-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fffdec;
+  border: 2px solid #232720;
+  border-radius: 14px;
+  padding: 6px 14px;
+  margin: 0.45rem 0 0.85rem;
+  box-shadow: 0 3px 0 #232720;
+}
+
+.derby-menu-trophy-banner .derby-trophy-mini-svg {
+  width: 30px;
+  height: 34px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+}
+
+.derby-menu-trophy-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.derby-menu-trophy-label {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #8c7a5c;
+  text-transform: uppercase;
+}
+
+.derby-menu-trophy-count {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #af1f24;
+  line-height: 1.1;
+}
+
+.derby-menu-active-horse-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f3f5e8;
+  border: 2px dashed #96ba7b;
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #232720;
+  margin-bottom: 1rem;
+}
+
+.derby-menu-actions-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  max-width: 460px;
+  margin-top: 0.5rem;
+}
+
+.derby-menu-subactions-row {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* --------------------------------------------------------------------------
+   KANDANG KUDAKU (Horse Collection & Stable)
+   -------------------------------------------------------------------------- */
+.derby-stable-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.derby-stable-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  background: #f3f5e8;
+  border: 2px dashed #96ba7b;
+  border-radius: 14px;
+  padding: 0.65rem 1rem;
+}
+
+.derby-stable-trophy-status {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #af1f24;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Rarity Badges */
+.derby-card-rarity {
+  display: inline-block;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1.5px solid #232720;
+  text-transform: uppercase;
+  margin: 3px 0 5px;
+  letter-spacing: 0.04em;
+}
+
+.derby-rarity--rakyat {
+  background-color: #96ba7b;
+  color: #ffffff;
+}
+
+.derby-rarity--elit {
+  background-color: #f4d35e;
+  color: #af1f24;
+}
+
+.derby-rarity--sultan {
+  background-color: #9b72aa;
+  color: #ffffff;
+}
+
+.derby-rarity--dewa {
+  background: linear-gradient(135deg, #ffd700, #ff8da1);
+  color: #232720;
+  border-color: #af1f24;
+  box-shadow: 0 1px 4px rgba(255, 141, 161, 0.4);
+}
+
+/* Locked Card Styling */
+.derby-horse-card.is-locked {
+  cursor: not-allowed;
+  background-color: #f5f5f0;
+  border-color: #8c8f88;
+  opacity: 0.78;
+}
+
+.derby-horse-card.is-locked:hover {
+  transform: none;
+  box-shadow: 0 6px 0 #232720;
+}
+
+.derby-horse-card.is-locked .derby-card-avatar {
+  filter: grayscale(1) opacity(0.35);
+}
+
+.derby-lock-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: #af1f24;
+  color: #ffffff;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-top: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.derby-unlock-req-tag {
+  display: inline-block;
+  background: #fdf2e9;
+  border: 1px dashed #c98266;
+  color: #af1f24;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-top: 3px;
+}
+
+/* Ability Badges on Cards */
+.derby-ability-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  margin: 6px 0;
+  width: 100%;
+}
+
+.derby-ability-tag {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.6rem;
+  font-weight: 700;
+  background: #fff8e1;
+  border: 1px solid #c98266;
+  color: #af1f24;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Interactive Preview Box in Kandang Kudaku */
+.derby-stable-preview-box {
+  background: #ffffff;
+  border: 3px solid #232720;
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: 0 5px 0 #232720;
+}
+
+.derby-preview-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+  min-width: 240px;
+}
+
+.derby-preview-stage {
+  width: 94px;
+  height: 76px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.derby-preview-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.derby-preview-title {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #af1f24;
+  margin: 0;
+}
+
+.derby-preview-desc {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.8rem;
+  color: #555e50;
+  margin: 0;
+}
+
+.derby-preview-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.derby-demo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background-color: #f4d35e;
+  color: #af1f24;
+  border: 2px solid #232720;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 2px 0 #232720;
+  transition: all 0.15s ease;
+}
+
+.derby-demo-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 0 #232720;
+}
+
+/* --------------------------------------------------------------------------
+   KOLEKSI PIALAKU (Trophy Collection Cabinet)
+   -------------------------------------------------------------------------- */
+.derby-trophies-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.derby-trophy-top-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background: #fffdec;
+  border: 3.5px solid #232720;
+  border-radius: 20px;
+  padding: 1.25rem;
+  box-shadow: 0 6px 0 #232720;
+  flex-wrap: wrap;
+}
+
+.derby-trophy-hero-svg {
+  width: 90px;
+  height: 100px;
+  filter: drop-shadow(0 6px 12px rgba(244, 211, 94, 0.45));
+  animation: derbyTrophyFloat 3s infinite ease-in-out;
+}
+
+@keyframes derbyTrophyFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+
+.derby-trophy-hero-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.derby-trophy-hero-count {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  color: #af1f24;
+  line-height: 1;
+  text-shadow: 2px 2px 0 #f4d35e;
+}
+
+.derby-trophy-hero-label {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #555e50;
+  text-transform: uppercase;
+}
+
+/* Physical Trophy Shelf */
+.derby-trophy-cabinet {
+  background: #c9a46c;
+  border: 4px solid #232720;
+  border-radius: 18px;
+  padding: 1.25rem 1rem;
+  box-shadow: inset 0 4px 12px rgba(0,0,0,0.25), 0 6px 0 #232720;
+}
+
+.derby-cabinet-title {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #232720;
+  background: #f4d35e;
+  border: 2px solid #232720;
+  border-radius: 6px;
+  padding: 3px 12px;
+  display: inline-block;
+  margin-bottom: 0.85rem;
+}
+
+.derby-trophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(62px, 1fr));
+  gap: 0.75rem;
+  min-height: 110px;
+}
+
+.derby-trophy-slot {
+  aspect-ratio: 1 / 1;
+  background: rgba(255, 255, 255, 0.4);
+  border: 2px dashed rgba(35, 39, 32, 0.35);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.derby-trophy-slot.has-trophy {
+  background: #fffdec;
+  border: 2px solid #232720;
+  box-shadow: 0 3px 0 #232720;
+}
+
+.derby-trophy-slot.has-trophy:hover {
+  transform: translateY(-4px);
+}
+
+.derby-trophy-slot .derby-trophy-mini-svg {
+  width: 44px;
+  height: 48px;
+}
+
+/* Unlock Milestone Progress Card */
+.derby-progress-card {
+  background: #ffffff;
+  border: 3px solid #232720;
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 4px 0 #232720;
+  text-align: center;
+}
+
+.derby-progress-msg {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #af1f24;
+  margin: 0 0 0.5rem;
+}
+
+.derby-progress-track {
+  width: 100%;
+  height: 16px;
+  background: #e2e6d6;
+  border-radius: 999px;
+  border: 2px solid #232720;
+  overflow: hidden;
+  position: relative;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.derby-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #96ba7b, #f4d35e, #af1f24);
+  border-radius: 999px;
+  transition: width 0.4s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.derby-progress-numbers {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #555e50;
+}
+
+/* Statistics Grid */
+.derby-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.derby-stat-box {
+  background: #f3f5e8;
+  border: 2px solid #232720;
+  border-radius: 12px;
+  padding: 0.75rem;
+  text-align: center;
+  box-shadow: 0 3px 0 #232720;
+}
+
+.derby-stat-box-val {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #af1f24;
+}
+
+.derby-stat-box-label {
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #555e50;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   SPECIAL IN-RACE ABILITY BUTTONS & ANIMATIONS
+   -------------------------------------------------------------------------- */
+.derby-ability-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(180deg, #9b72aa 0%, #7a4b69 100%);
+  color: #ffffff;
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.05rem;
+  font-weight: 800;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 3px solid #232720;
+  box-shadow: 0 4px 0 #232720, 0 6px 12px rgba(0,0,0,0.15);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  touch-action: manipulation;
+  transition: all 0.1s ease;
+}
+
+.derby-ability-btn--fly {
+  background: linear-gradient(180deg, #f794b2 0%, #df577f 100%);
+  color: #ffffff;
+}
+
+.derby-ability-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #232720, 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.derby-ability-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #232720;
+}
+
+.derby-ability-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  filter: grayscale(0.5);
+  transform: none !important;
+  box-shadow: 0 2px 0 #232720 !important;
+}
+
+.derby-ability-cooldown-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  background: rgba(35, 39, 32, 0.45);
+  width: 0%;
+  pointer-events: none;
+  transition: width 0.1s linear;
+}
+
+/* In-Race Jumping Animation */
+.derby-racer.is-jumping {
+  transform: translateY(-38px) rotate(-6deg) scale(1.04);
+  transition: transform 0.28s cubic-bezier(0.18, 0.9, 0.35, 1.3);
+}
+
+/* In-Race Flying Animation */
+.derby-racer.is-flying {
+  transform: translateY(-32px);
+  animation: derbyFlyHover 0.65s infinite alternate ease-in-out;
+  transition: transform 0.4s ease-out;
+}
+
+@keyframes derbyFlyHover {
+  0% { transform: translateY(-30px); }
+  100% { transform: translateY(-36px); }
+}
+
+/* Glowing Unicorn Horn for Peony */
+.derby-horn-glow {
+  filter: drop-shadow(0 0 6px #f4d35e) drop-shadow(0 0 10px #ff8da1);
+  animation: derbyHornPulse 1.2s infinite alternate ease-in-out;
+}
+
+.derby-racer.is-flying .derby-horn-glow {
+  filter: drop-shadow(0 0 12px #f4d35e) drop-shadow(0 0 20px #ff3b68) brightness(1.3);
+}
+
+@keyframes derbyHornPulse {
+  0% { opacity: 0.8; transform: scale(0.95); }
+  100% { opacity: 1; transform: scale(1.15); }
+}
+
+/* Sparkling tail emitter container */
+.derby-sparkle-trail {
+  position: absolute;
+  left: -8px;
+  top: 26px;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  font-size: 14px;
+  line-height: 1;
+  animation: derbyTailTwinkle 0.4s infinite alternate;
+}
+
+@keyframes derbyTailTwinkle {
+  0% { opacity: 0.4; transform: scale(0.7) rotate(0deg); }
+  100% { opacity: 1; transform: scale(1.2) rotate(25deg); }
+}
+
+/* --------------------------------------------------------------------------
+   BIG GOLDEN TROPHY REWARD POPUP (Race Won)
+   -------------------------------------------------------------------------- */
+.derby-trophy-celebrate-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0.5rem 0 1rem;
+  animation: derbyTrophyPop 0.8s cubic-bezier(0.18, 1.4, 0.4, 1) forwards;
+}
+
+@keyframes derbyTrophyPop {
+  0% { transform: scale(0.2) rotate(-15deg); opacity: 0; }
+  60% { transform: scale(1.2) rotate(4deg); opacity: 1; }
+  80% { transform: scale(0.95) rotate(-2deg); }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.derby-trophy-grand-cup {
+  width: 120px;
+  height: 130px;
+  filter: drop-shadow(0 8px 24px rgba(244, 211, 94, 0.7)) drop-shadow(0 4px 10px rgba(175, 31, 36, 0.3));
+  margin-bottom: 0.5rem;
+}
+
+.derby-trophy-awarded-pill {
+  background: #f4d35e;
+  color: #af1f24;
+  border: 2.5px solid #232720;
+  border-radius: 999px;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.95rem;
+  font-weight: 800;
+  padding: 4px 18px;
+  box-shadow: 0 4px 0 #232720;
+}
+
+/* --------------------------------------------------------------------------
+   CELEBRATORY HORSE UNLOCKING MODAL OVERLAY
+   -------------------------------------------------------------------------- */
+.derby-unlock-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(35, 39, 32, 0.8);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: derbyFadeIn 0.3s ease;
+}
+
+.derby-unlock-modal.is-active {
+  display: flex;
+}
+
+.derby-unlock-card {
+  background: #fffdec;
+  border: 5px solid #af1f24;
+  border-radius: 24px;
+  box-shadow: 0 20px 48px rgba(0,0,0,0.4), 0 0 0 6px #f4d35e;
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  box-sizing: border-box;
+  animation: derbyModalPop 0.45s cubic-bezier(0.18, 1.3, 0.35, 1) forwards;
+}
+
+@keyframes derbyModalPop {
+  0% { transform: scale(0.6); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.derby-unlock-headline {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 900;
+  color: #af1f24;
+  margin: 0;
+  text-shadow: 2px 2px 0 #f4d35e;
+}
+
+.derby-unlock-rarity-badge {
+  display: inline-block;
+  font-family: var(--font-family-primary, 'Space Mono', monospace);
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 4px 14px;
+  border-radius: 999px;
+  border: 2px solid #232720;
+  margin: 0.5rem 0 0.85rem;
+  text-transform: uppercase;
+}
+
+.derby-unlock-avatar-wrap {
+  width: 150px;
+  height: 120px;
+  margin: 0.5rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 8px 18px rgba(175, 31, 36, 0.25));
+}
+
+.derby-unlock-name {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #232720;
+  margin: 0.25rem 0;
+}
+
+.derby-unlock-desc {
+  font-family: var(--font-family-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 0.9rem;
+  color: #555e50;
+  line-height: 1.35;
+  margin: 0 0 1rem;
+}
+
+@media screen and (max-width: 600px) {
+  .derby-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  .derby-stable-preview-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .derby-preview-left {
+    flex-direction: column;
+    text-align: center;
+  }
+  .derby-preview-info {
+    align-items: center;
+  }
+
+  /* Touch-friendly mobile buttons, compact HUD, and visible race arena */
+  .derby-btn {
+    min-height: 46px;
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .derby-menu-subactions-row {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.55rem;
+  }
+
+  .derby-select-actions,
+  .derby-results-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.55rem;
+  }
+
+  .derby-race-hud {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.55rem 0.65rem;
+  }
+
+  .derby-stamina-wrap {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .derby-arena {
+    overflow: hidden;
+    border-radius: 14px;
+  }
+
+  .derby-lane {
+    height: 50px;
+  }
+
+  .derby-racer {
+    width: 48px;
+    height: 42px;
+  }
+
+  .derby-race-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.55rem;
+    padding: 0.6rem;
+  }
+
+  .derby-controls-hint {
+    justify-content: center;
+    text-align: center;
+    font-size: 0.66rem;
+    flex-wrap: wrap;
+  }
+
+  .derby-race-controls > div:last-child {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .derby-accel-btn,
+  .derby-ability-btn {
+    flex: 1 1 0;
+    min-height: 52px;
+    font-size: 1rem;
+    padding: 10px 14px;
+  }
+
+  .derby-jockey-box {
+    max-width: 100% !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .derby-jockey-input {
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .derby-unlock-modal {
+    height: 100dvh;
+    padding: 12px;
+  }
+
+  .derby-unlock-card {
+    max-height: 90dvh;
+    overflow-y: auto;
+  }
+}
+
+/* ==========================================================================
+   FINAL MOBILE PORTRAIT POLISH — LAEL'S DERBY (PORTRAIT ONLY)
+   Strictly scoped to @media screen and (max-width: 768px) and (orientation: portrait).
+   Desktop, Laptop, Tablet Landscape & Mobile Landscape remain 100% LOCKED.
+   ========================================================================== */
+@media screen and (max-width: 768px) and (orientation: portrait) {
+  .derby-section {
+    padding: 1.25rem 10px 2rem;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .derby-game-frame {
+    width: 100%;
+    max-width: 100%;
+    border-width: 3.5px;
+    border-radius: 20px;
+    box-sizing: border-box;
+  }
+
+  .derby-frame-banner {
+    padding: 0.65rem 0.75rem;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .derby-badge-event {
+    font-size: 0.62rem;
+    padding: 3px 9px;
+    letter-spacing: 0.03em;
+  }
+
+  .derby-trophy-pill,
+  .derby-audio-toggle {
+    font-size: 0.64rem;
+    padding: 4px 9px;
+    min-height: 30px;
+  }
+
+  .derby-screen {
+    padding: 0.9rem 0.8rem 1.1rem;
+    box-sizing: border-box;
+  }
+
+  .derby-menu-card {
+    gap: 0.5rem;
+  }
+
+  .derby-poster-badge {
+    font-size: 0.66rem;
+    padding: 4px 12px;
+    margin-bottom: 0.1rem;
+  }
+
+  .derby-screen-title {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    line-height: 1.1;
+    margin: 0.1rem 0;
+  }
+
+  .derby-screen-subtitle {
+    font-size: 0.68rem;
+    line-height: 1.35;
+    max-width: 310px;
+    margin: 0 auto 0.2rem;
+    text-wrap: balance;
+  }
+
+  .derby-menu-active-horse-pill {
+    font-size: 0.72rem;
+    padding: 5px 12px;
+    margin: 0.1rem auto;
+  }
+
+  /* Compact Hero Horse Illustration so primary CTA stays visible on portrait screens */
+  .derby-hero-illustration {
+    height: 108px;
+    margin: 0.15rem auto;
+  }
+
+  .derby-hero-illustration svg,
+  .derby-hero-illustration img {
+    max-height: 104px;
+    width: auto;
+  }
+
+  .derby-menu-trophy-banner {
+    padding: 0.45rem 0.95rem;
+    gap: 0.6rem;
+    margin: 0.15rem auto;
+  }
+
+  .derby-trophy-mini-svg {
+    width: 28px;
+    height: 30px;
+  }
+
+  .derby-menu-trophy-label {
+    font-size: 0.58rem;
+  }
+
+  .derby-menu-trophy-count {
+    font-size: 1rem;
+  }
+
+  /* Clean 2x2 Feature Pill Grid with zero text clipping */
+  .derby-menu-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+    width: 100%;
+    max-width: 100%;
+    margin: 0.2rem auto;
+  }
+
+  .derby-menu-feat-item {
+    font-size: 0.58rem;
+    padding: 5px 5px;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.25;
+    white-space: normal;
+    overflow: visible;
+    text-wrap: balance;
+    box-sizing: border-box;
+  }
+
+  .derby-menu-instruction {
+    font-size: 0.76rem;
+    line-height: 1.45;
+    max-width: 330px;
+    margin: 0.25rem auto 0.55rem;
+    text-wrap: pretty;
+  }
+
+  .derby-menu-actions {
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  /* Stable Screen (Kandang Kudaku): balanced subtitle + single-line lock badges */
+  .derby-stable-trophy-status {
+    padding: 0.7rem 0.85rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .derby-stable-trophy-status p {
+    font-size: 0.76rem;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  .derby-horses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+
+  .derby-horse-card {
+    padding: 0.75rem 0.55rem 0.7rem;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .derby-lock-badge {
+    font-size: 0.58rem;
+    padding: 3px 6px;
+    line-height: 1.2;
+    white-space: nowrap;
+    justify-content: center;
+    text-align: center;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .derby-horse-desc {
+    font-size: 0.7rem;
+    line-height: 1.35;
+    text-wrap: pretty;
+  }
+}

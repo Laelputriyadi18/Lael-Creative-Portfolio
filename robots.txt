@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /projects/
+Allow: /asset/
+
+Sitemap: https://laelputriyadi.com/sitemap.xml

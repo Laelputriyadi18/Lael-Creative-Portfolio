@@ -1,0 +1,2581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Personal portfolio of Lael Putriyadi — featuring playful illustration-led branding, packaging design, visual identity, infographics, and interactive scrapbook experiences." />
+    <title>Lael — Personal Portfolio & Creative Archive</title>
+    <link rel="canonical" href="https://laelputriyadi.com/" />
+  <link rel="icon" type="image/png" href="asset/image/LOGOGRAM/LOGOGRAM-1.png" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://laelputriyadi.com/" />
+    <meta property="og:title" content="Lael — Personal Portfolio & Creative Archive" />
+    <meta property="og:description"
+        content="Personal portfolio of Lael Putriyadi — featuring playful illustration-led branding, packaging design, visual identity, and interactive scrapbook experiences." />
+    <meta property="og:image"
+        content="https://laelputriyadi.com/asset/image/PROJECTS/PROJECT-1/PROJECT-1-THUMB.png" />
+    <meta property="og:site_name" content="Lael Portfolio" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lael — Personal Portfolio & Creative Archive" />
+    <meta name="twitter:description"
+        content="Personal portfolio of Lael Putriyadi — featuring playful illustration-led branding, packaging design, and visual identity." />
+    <meta name="twitter:image"
+        content="https://laelputriyadi.com/asset/image/PROJECTS/PROJECT-1/PROJECT-1-THUMB.png" />
+
+    <!-- JSON-LD Structured Data Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Lael Putriyadi",
+      "url": "https://laelputriyadi.com",
+      "image": "https://laelputriyadi.com/asset/image/PROJECTS/PROJECT-3/PROJECT-3-THUMB.png",
+      "jobTitle": "Graphic Designer & Illustrator",
+      "sameAs": [
+        "https://www.instagram.com/laelputriydi/"
+      ],
+      "knowsAbout": ["Branding", "Visual Identity", "Typography", "Packaging Design", "Editorial Design", "Infographics", "Illustration"]
+    }
+    </script>
+
+    <!-- Google Fonts: Space Mono & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="asset/css/style.css" />
+    <link rel="stylesheet" href="asset/css/derby.css" />
+
+    <!-- Preload Mascot Layer Assets & Logogram 1 -->
+    <link rel="preload" as="image" href="asset/image/HOME-PAGE/maskot-49.png" />
+    <link rel="preload" as="image" href="asset/image/HOME-PAGE/maskot-50.png" />
+    <link rel="preload" as="image" href="asset/image/HOME-PAGE/maskot-51.png" />
+    <link rel="preload" as="image" href="asset/image/HOME-PAGE/maskot-52.png" />
+    <link rel="preload" as="image" href="asset/image/HOME-PAGE/maskot-53.png" />
+    <link rel="preload" as="image" href="asset/image/HOME-PAGE/maskot-54.png" />
+    <link rel="preload" as="image" href="asset/image/LOGOGRAM/LOGOGRAM-1.png" />
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+       Interactive Mascot Entrance Animation Overlay
+       ========================================================================== -->
+    <aside id="mascot-intro" class="mascot-intro-overlay" aria-label="Welcome animation" role="dialog"
+        aria-modal="true">
+        <div class="mascot-intro-stage">
+
+            <!-- Original Unchanged Lael Mascot (6 Original PNG Layers: Maskot 49–54) -->
+            <div class="mascot-character" id="mascot-character" role="img"
+                aria-label="Lael mascot opening mouth into a portal to enter the portfolio">
+                <div class="mascot-layers" id="mascot-layers" aria-hidden="true">
+                    <img src="asset/image/HOME-PAGE/maskot-49.png" alt="" class="mascot-layer layer-hair-back"
+                        draggable="false" />
+                    <img src="asset/image/HOME-PAGE/maskot-51.png" alt="" class="mascot-layer layer-face" draggable="false" />
+                    <img src="asset/image/HOME-PAGE/maskot-54.png" alt="" class="mascot-layer layer-ears" draggable="false" />
+                    <img src="asset/image/HOME-PAGE/maskot-52.png" alt="" class="mascot-layer layer-eyes" draggable="false" />
+                    <img src="asset/image/HOME-PAGE/maskot-50.png" alt="" class="mascot-layer layer-bangs" draggable="false" />
+                    <img src="asset/image/HOME-PAGE/maskot-53.png" alt="" class="mascot-layer layer-mouth" id="layer-mouth"
+                        draggable="false" />
+                </div>
+            </div>
+
+            <!-- Dark-Red / Burgundy Circular Portal originating strictly from Maskot 53 mouth -->
+            <div class="mascot-portal-layer" id="mascotPortalLayer" aria-hidden="true">
+                <div class="mascot-portal-circle" id="mascotPortalCircle">
+                    <div class="mascot-portal-ring mascot-portal-ring--1"></div>
+                    <div class="mascot-portal-ring mascot-portal-ring--2"></div>
+                </div>
+                <div class="mascot-portal-emblem" id="mascotPortalEmblem">
+                    <img src="asset/image/LOGOGRAM/LOGOGRAM-1.png" alt="" class="mascot-portal-logogram"
+                        draggable="false" />
+                </div>
+            </div>
+
+            <!-- Intro UI: Caption & Skip Action (unchanged) -->
+            <div class="mascot-intro-ui" id="mascot-intro-ui">
+                <p class="mascot-intro-caption">Welcome to Lael's Portfolio</p>
+                <button type="button" class="mascot-skip-btn" id="mascot-skip-btn" aria-label="Skip entrance animation">
+                    Skip Intro ➔
+                </button>
+            </div>
+
+        </div>
+    </aside>
+
+    <!-- ==========================================================================
+       Interactive Welcome Card Intro: Playing-Card Ritual ("Pick a card")
+       ========================================================================== -->
+    <aside class="welcome-card-modal" id="welcomeCardModal" role="dialog" aria-modal="true"
+        aria-labelledby="welcomeCardHeading" style="display: none;">
+        <div class="welcome-stage">
+
+            <!-- Intro Badge & Small Title -->
+            <div class="welcome-intro-badge-wrap">
+                <div class="welcome-intro-badge">
+                    <span>★ SELAMAT DATANG ★</span>
+                </div>
+                <h2 class="welcome-intro-subtitle" id="welcomeCardHeading">Pilih satu kartu untuk memulai petualangan!
+                </h2>
+            </div>
+
+            <!-- 5 Landscape Welcome Cards Deck -->
+            <div class="welcome-cards-deck" id="welcomeCardsDeck" role="region"
+                aria-label="Pilihan 5 Kartu Selamat Datang">
+
+                <!-- CARD 1: Flower Doodles + LOGOGRAM-1 -->
+                <div class="welcome-card-item welcome-card-item--1" tabindex="0" role="button" data-card-index="0"
+                    aria-label="Kartu 1: Buka pantun selamat datang">
+                    <span class="card-hover-hint">pilih aku! ✿</span>
+                    <div class="welcome-card-inner">
+                        <!-- Unrevealed Face (Card Back) -->
+                        <div class="welcome-card-face welcome-card-back card-theme--flowers">
+                            <div class="card-back-frame">
+                                <div class="card-back-pattern-layer" aria-hidden="true"></div>
+                                <div class="card-top-decor">
+                                    <span class="postcard-serial">№ 01</span>
+                                    <span class="postcard-stamp-mark">POSTCARD ✿ LAEL</span>
+                                </div>
+                                <div class="card-back-center-medallion">
+                                    <img src="asset/image/LOGOGRAM/LOGOGRAM-1.png" alt="Lael Logogram 1"
+                                        class="card-back-logo-img" />
+                                </div>
+                                <div class="card-bottom-decor">
+                                    <span class="card-decor-tag">FLOWER PETALS</span>
+                                    <span class="card-decor-icons">✿ ✦ ✿</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revealed Face (Pantun 1) -->
+                        <div class="welcome-card-face welcome-card-front">
+                            <div class="card-front-washi" aria-hidden="true"></div>
+                            <div class="card-front-header">
+                                <span class="card-front-badge">UNTUKMU ♡</span>
+                            </div>
+                            <div class="pantun-verse-wrap">
+                                <p class="pantun-verse-line">Naik kuda membawa bunga,</p>
+                                <p class="pantun-verse-line">bunganya mekar warna-warni.</p>
+                                <p class="pantun-verse-line">Selamat datang di dunia Lael,</p>
+                                <p class="pantun-verse-line">yuk berpetualang di sini! ♡</p>
+                                <span class="pantun-card-sig">— Lael ♡</span>
+                            </div>
+                            <div class="card-front-doodles" aria-hidden="true">
+                                <span>✦</span>
+                                <span>★</span>
+                                <span>✿</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: Stars / Sparkles + LOGOGRAM-2 -->
+                <div class="welcome-card-item welcome-card-item--2" tabindex="0" role="button" data-card-index="1"
+                    aria-label="Kartu 2: Buka pantun selamat datang">
+                    <span class="card-hover-hint">yang ini! ✦</span>
+                    <div class="welcome-card-inner">
+                        <!-- Unrevealed Face (Card Back) -->
+                        <div class="welcome-card-face welcome-card-back card-theme--stars">
+                            <div class="card-back-frame">
+                                <div class="card-back-pattern-layer" aria-hidden="true"></div>
+                                <div class="card-top-decor">
+                                    <span class="postcard-serial">№ 02</span>
+                                    <span class="postcard-stamp-mark">SUNFLOWER ★ 2026</span>
+                                </div>
+                                <div class="card-back-center-medallion">
+                                    <img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt="Lael Logogram 2"
+                                        class="card-back-logo-img" />
+                                </div>
+                                <div class="card-bottom-decor">
+                                    <span class="card-decor-tag">GOLDEN SPARKLE</span>
+                                    <span class="card-decor-icons">★ ✦ ★</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revealed Face (Pantun 2) -->
+                        <div class="welcome-card-face welcome-card-front">
+                            <div class="card-front-washi" aria-hidden="true"></div>
+                            <div class="card-front-header">
+                                <span class="card-front-badge">UNTUKMU ♡</span>
+                            </div>
+                            <div class="pantun-verse-wrap">
+                                <p class="pantun-verse-line">Jalan-jalan membawa kamera,</p>
+                                <p class="pantun-verse-line">jangan lupa simpan cerita.</p>
+                                <p class="pantun-verse-line">Selamat datang, teman semua,</p>
+                                <p class="pantun-verse-line">mari menjelajah dunia Lael bersama!</p>
+                                <span class="pantun-card-sig">— Lael ✦</span>
+                            </div>
+                            <div class="card-front-doodles" aria-hidden="true">
+                                <span>★</span>
+                                <span>✦</span>
+                                <span>★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Tiny Hearts + LOGOGRAM-3 -->
+                <div class="welcome-card-item welcome-card-item--3" tabindex="0" role="button" data-card-index="2"
+                    aria-label="Kartu 3: Buka pantun selamat datang">
+                    <span class="card-hover-hint">buka aku! ♥</span>
+                    <div class="welcome-card-inner">
+                        <!-- Unrevealed Face (Card Back) -->
+                        <div class="welcome-card-face welcome-card-back card-theme--hearts">
+                            <div class="card-back-frame">
+                                <div class="card-back-pattern-layer" aria-hidden="true"></div>
+                                <div class="card-top-decor">
+                                    <span class="postcard-serial">№ 03</span>
+                                    <span class="postcard-stamp-mark">ROSE CROWN ♥ SPECIAL</span>
+                                </div>
+                                <div class="card-back-center-medallion">
+                                    <img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt="Lael Logogram 3"
+                                        class="card-back-logo-img" />
+                                </div>
+                                <div class="card-bottom-decor">
+                                    <span class="card-decor-tag">SWEET MEMORIES</span>
+                                    <span class="card-decor-icons">♥ ✦ ♥</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revealed Face (Pantun 3) -->
+                        <div class="welcome-card-face welcome-card-front">
+                            <div class="card-front-washi" aria-hidden="true"></div>
+                            <div class="card-front-header">
+                                <span class="card-front-badge">UNTUKMU ♡</span>
+                            </div>
+                            <div class="pantun-verse-wrap">
+                                <p class="pantun-verse-line">Pergi ke taman melihat merpati,</p>
+                                <p class="pantun-verse-line">pulang membawa bunga.</p>
+                                <p class="pantun-verse-line">Senang sekali kamu datang kemari,</p>
+                                <p class="pantun-verse-line">selamat menjelajah dunia Lael ya!</p>
+                                <span class="pantun-card-sig">— Lael ♡</span>
+                            </div>
+                            <div class="card-front-doodles" aria-hidden="true">
+                                <span>♥</span>
+                                <span>✦</span>
+                                <span>✿</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 4: Horse / Derby Ticket Reference + LOGOGRAM-4 -->
+                <div class="welcome-card-item welcome-card-item--4" tabindex="0" role="button" data-card-index="3"
+                    aria-label="Kartu 4: Buka pantun selamat datang">
+                    <span class="card-hover-hint">tiket ini! ✦</span>
+                    <div class="welcome-card-inner">
+                        <!-- Unrevealed Face (Card Back) -->
+                        <div class="welcome-card-face welcome-card-back card-theme--ticket">
+                            <div class="card-back-frame">
+                                <div class="card-back-pattern-layer" aria-hidden="true"></div>
+                                <div class="card-top-decor">
+                                    <span class="postcard-serial">№ 04</span>
+                                    <span class="postcard-stamp-mark">DERBY TICKET • PASS</span>
+                                </div>
+                                <div class="card-back-center-medallion">
+                                    <img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt="Lael Logogram 4"
+                                        class="card-back-logo-img" />
+                                </div>
+                                <div class="card-bottom-decor">
+                                    <span class="card-decor-tag">DERBY RACE PASS</span>
+                                    <span class="card-decor-icons">★ ✦ ★</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revealed Face (Pantun 4) -->
+                        <div class="welcome-card-face welcome-card-front">
+                            <div class="card-front-washi" aria-hidden="true"></div>
+                            <div class="card-front-header">
+                                <span class="card-front-badge">UNTUKMU ♡</span>
+                            </div>
+                            <div class="pantun-verse-wrap">
+                                <p class="pantun-verse-line">Naik kereta menuju kota,</p>
+                                <p class="pantun-verse-line">turun sebentar membeli pita.</p>
+                                <p class="pantun-verse-line">Kalau sudah sampai di sini,</p>
+                                <p class="pantun-verse-line">yuk lihat-lihat isi portofolio Lael!</p>
+                                <span class="pantun-card-sig">— Lael ♡</span>
+                            </div>
+                            <div class="card-front-doodles" aria-hidden="true">
+                                <span>✦</span>
+                                <span>★</span>
+                                <span>✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 5: Camera / Scrapbook Doodles + LOGOGRAM-1 -->
+                <div class="welcome-card-item welcome-card-item--5" tabindex="0" role="button" data-card-index="4"
+                    aria-label="Kartu 5: Buka pantun selamat datang">
+                    <span class="card-hover-hint">cerita ini! ✦</span>
+                    <div class="welcome-card-inner">
+                        <!-- Unrevealed Face (Card Back) -->
+                        <div class="welcome-card-face welcome-card-back card-theme--scrapbook">
+                            <div class="card-back-frame">
+                                <div class="card-back-pattern-layer" aria-hidden="true"></div>
+                                <div class="card-top-decor">
+                                    <span class="postcard-serial">№ 05</span>
+                                    <span class="postcard-stamp-mark">LAEL'S SCRAPBOOK</span>
+                                </div>
+                                <div class="card-back-center-medallion">
+                                    <img src="asset/image/LOGOGRAM/LOGOGRAM-1.png" alt="Lael Logogram 5"
+                                        class="card-back-logo-img" />
+                                </div>
+                                <div class="card-bottom-decor">
+                                    <span class="card-decor-tag">MEMOIR EDITION</span>
+                                    <span class="card-decor-icons">★ ✦ ★</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revealed Face (Pantun 5) -->
+                        <div class="welcome-card-face welcome-card-front">
+                            <div class="card-front-washi" aria-hidden="true"></div>
+                            <div class="card-front-header">
+                                <span class="card-front-badge">UNTUKMU ♡</span>
+                            </div>
+                            <div class="pantun-verse-wrap">
+                                <p class="pantun-verse-line">Buka halaman menemukan cerita,</p>
+                                <p class="pantun-verse-line">satu per satu jadi memori.</p>
+                                <p class="pantun-verse-line">Selamat datang di dunia kecil Lael,</p>
+                                <p class="pantun-verse-line">semoga betah berkeliling di sini! ♡</p>
+                                <span class="pantun-card-sig">— Lael ♡</span>
+                            </div>
+                            <div class="card-front-doodles" aria-hidden="true">
+                                <span>★</span>
+                                <span>✦</span>
+                                <span>★</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Controls Area -->
+            <div class="welcome-modal-footer">
+                <p class="welcome-instruction-hint" id="welcomeInstructionHint">
+                    pilih satu kartu dulu sebelum mulai ya ♡
+                </p>
+                <button type="button" class="welcome-explore-btn" id="welcomeExploreBtn" style="display: none;">
+                    <span>MULAI JELAJAHI</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+            </div>
+
+        </div>
+    </aside>
+
+    <!-- ==========================================================================
+       Site Header
+       Consists of two sections:
+       1. Top Announcement Bar (infinite seamless marquee with mascot & wordmark)
+       2. Navigation Bar (mascot brandmark on left, navigation links on right)
+       ========================================================================== -->
+    <header class="site-header" role="banner">
+
+        <!-- 1. Announcement Bar -->
+        <div class="announcement-bar" role="region" aria-label="Announcement marquee">
+            <div class="marquee-track">
+
+                <!-- Primary Marquee Sequence -->
+                <div class="marquee-group">
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt="Lael logogram 2"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt="Lael logogram 3"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt="Lael logogram 4"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt="Lael logogram 2"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt="Lael logogram 3"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt="Lael logogram 4"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt="Lael logogram 2"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt="Lael logogram 3"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt="Lael logogram 4"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt="Lael logogram 2"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt="Lael logogram 3"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt="Lael logogram 4"
+                            class="marquee-logogram" /></div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="lael logo"
+                            class="marquee-wordmark" /></div>
+                </div>
+
+                <!-- Duplicated Marquee Sequence (aria-hidden for screen readers, ensures 100% seamless loop) -->
+                <div class="marquee-group" aria-hidden="true">
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt=""
+                            class="marquee-logogram" />
+                    </div>
+                    <div class="marquee-item"><img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="" class="marquee-wordmark" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- 2. Navigation Bar -->
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+
+                <!-- Brand Logogram Animated Home Button (Left) -->
+                <a href="#home" class="nav-brand" id="navBrandLogo" aria-label="Lael — Kembali ke Home"
+                    title="Kembali ke Home">
+                    <div class="brand-logogram-switcher" aria-hidden="true">
+                        <img src="asset/image/LOGOGRAM/LOGOGRAM-1.png" alt="Lael Logogram 1"
+                            class="brand-logogram-img" />
+                        <img src="asset/image/LOGOGRAM/LOGOGRAM-2.png" alt="Lael Logogram 2"
+                            class="brand-logogram-img" />
+                        <img src="asset/image/LOGOGRAM/LOGOGRAM-3.png" alt="Lael Logogram 3"
+                            class="brand-logogram-img" />
+                        <img src="asset/image/LOGOGRAM/LOGOGRAM-4.png" alt="Lael Logogram 4"
+                            class="brand-logogram-img" />
+                    </div>
+                </a>
+
+                <!-- Navigation Links (Right) -->
+                <ul class="nav-links" id="nav-links">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">
+                            <span class="nav-link-text">Home</span>
+                            <span class="nav-sprinkles" aria-hidden="true">
+                                <span class="nav-sprinkle nav-sprinkle--1 nav-sprinkle--red">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--2 nav-sprinkle--yellow">★</span>
+                                <span class="nav-sprinkle nav-sprinkle--3 nav-sprinkle--red">●</span>
+                                <span class="nav-sprinkle nav-sprinkle--4 nav-sprinkle--yellow">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--5 nav-sprinkle--red">╱</span>
+                                <span class="nav-sprinkle nav-sprinkle--6 nav-sprinkle--yellow">●</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            <span class="nav-link-text">About</span>
+                            <span class="nav-sprinkles" aria-hidden="true">
+                                <span class="nav-sprinkle nav-sprinkle--1 nav-sprinkle--red">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--2 nav-sprinkle--yellow">★</span>
+                                <span class="nav-sprinkle nav-sprinkle--3 nav-sprinkle--red">●</span>
+                                <span class="nav-sprinkle nav-sprinkle--4 nav-sprinkle--yellow">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--5 nav-sprinkle--red">╱</span>
+                                <span class="nav-sprinkle nav-sprinkle--6 nav-sprinkle--yellow">●</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#experience" class="nav-link">
+                            <span class="nav-link-text">Experience</span>
+                            <span class="nav-sprinkles" aria-hidden="true">
+                                <span class="nav-sprinkle nav-sprinkle--1 nav-sprinkle--red">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--2 nav-sprinkle--yellow">★</span>
+                                <span class="nav-sprinkle nav-sprinkle--3 nav-sprinkle--red">●</span>
+                                <span class="nav-sprinkle nav-sprinkle--4 nav-sprinkle--yellow">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--5 nav-sprinkle--red">╱</span>
+                                <span class="nav-sprinkle nav-sprinkle--6 nav-sprinkle--yellow">●</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#project" class="nav-link">
+                            <span class="nav-link-text">Project</span>
+                            <span class="nav-sprinkles" aria-hidden="true">
+                                <span class="nav-sprinkle nav-sprinkle--1 nav-sprinkle--red">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--2 nav-sprinkle--yellow">★</span>
+                                <span class="nav-sprinkle nav-sprinkle--3 nav-sprinkle--red">●</span>
+                                <span class="nav-sprinkle nav-sprinkle--4 nav-sprinkle--yellow">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--5 nav-sprinkle--red">╱</span>
+                                <span class="nav-sprinkle nav-sprinkle--6 nav-sprinkle--yellow">●</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#derby" class="nav-link">
+                            <span class="nav-link-text">Derby</span>
+                            <span class="nav-sprinkles" aria-hidden="true">
+                                <span class="nav-sprinkle nav-sprinkle--1 nav-sprinkle--red">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--2 nav-sprinkle--yellow">★</span>
+                                <span class="nav-sprinkle nav-sprinkle--3 nav-sprinkle--red">●</span>
+                                <span class="nav-sprinkle nav-sprinkle--4 nav-sprinkle--yellow">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--5 nav-sprinkle--red">╱</span>
+                                <span class="nav-sprinkle nav-sprinkle--6 nav-sprinkle--yellow">●</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">
+                            <span class="nav-link-text">Contact</span>
+                            <span class="nav-sprinkles" aria-hidden="true">
+                                <span class="nav-sprinkle nav-sprinkle--1 nav-sprinkle--red">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--2 nav-sprinkle--yellow">★</span>
+                                <span class="nav-sprinkle nav-sprinkle--3 nav-sprinkle--red">●</span>
+                                <span class="nav-sprinkle nav-sprinkle--4 nav-sprinkle--yellow">✦</span>
+                                <span class="nav-sprinkle nav-sprinkle--5 nav-sprinkle--red">╱</span>
+                                <span class="nav-sprinkle nav-sprinkle--6 nav-sprinkle--yellow">●</span>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button type="button" class="nav-music-toggle is-muted" id="globalMusicToggle"
+                        aria-label="Putar musik latar Lael’s Little Adventure" aria-pressed="false"
+                        title="Lael’s Little Adventure — Musik Latar">
+                        <span class="music-disc-icon" aria-hidden="true">
+                            <svg class="music-icon-svg" viewBox="0 0 20 20" width="15" height="15" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <g class="music-disc-spin">
+                                    <circle cx="10" cy="10" r="8.2" fill="#FFFDF8" stroke="currentColor"
+                                        stroke-width="1.6"></circle>
+                                    <circle cx="10" cy="10" r="5.4" stroke="currentColor" stroke-width="0.9"
+                                        stroke-dasharray="2.4 2"></circle>
+                                    <circle cx="10" cy="10" r="2.7" fill="#AF1F24" stroke="currentColor"
+                                        stroke-width="1.1"></circle>
+                                    <circle cx="10" cy="10" r="0.85" fill="#FFFDF8"></circle>
+                                </g>
+                                <line class="music-off-slash" x1="3" y1="17" x2="17" y2="3" stroke="#AF1F24"
+                                    stroke-width="2.1" stroke-linecap="round"></line>
+                            </svg>
+                        </span>
+                        <span class="music-bars" aria-hidden="true">
+                            <span class="music-bar music-bar--1"></span>
+                            <span class="music-bar music-bar--2"></span>
+                            <span class="music-bar music-bar--3"></span>
+                        </span>
+                        <span class="music-toggle-label">MUSIC OFF</span>
+                    </button>
+                    <button type="button" class="nav-sound-toggle" id="globalSoundToggle"
+                        aria-label="Aktifkan atau matikan suara efek" title="Suara: Nyala">
+                        <svg class="sound-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none"
+                            stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"></polygon>
+                            <path class="sound-wave sound-wave--1" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            <path class="sound-wave sound-wave--2" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                            <line class="sound-mute-line" x1="23" y1="1" x2="1" y2="23"></line>
+                        </svg>
+                        <span class="sound-toggle-label">SOUND: ON</span>
+                    </button>
+                    <!-- Mobile Navigation Toggle Button -->
+                    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false"
+                        aria-controls="nav-links" aria-label="Toggle navigation menu">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==========================================================================
+       Main Content Area
+       ========================================================================== -->
+    <main id="main">
+        <!-- ==========================================================================
+       1. Home Hero Section: Personal Archive Scrapbook Collage (Full Width)
+       ========================================================================== -->
+        <section id="home" class="home-hero" aria-label="Personal Archive Hero">
+            <div class="hero-canvas" id="hero-canvas">
+
+                <!-- Central Scrapbook Paper & Title Plate -->
+                <div class="hero-central-paper" id="hero-central-paper">
+                    <img src="asset/image/HOME-PAGE/home_page1_element-06.png" alt="Scrapbook cloud paper"
+                        class="central-paper-bg" />
+                    <div class="central-paper-content">
+                        <h1 class="hero-title" id="heroTypewriterTitle" aria-label="Kumpulan Karya & Ceritaku">
+                            <span class="hero-title-line" id="heroTitleLine1">Kumpulan</span>
+                            <span class="hero-title-line" id="heroTitleLine2">Karya & Ceritaku</span>
+                        </h1>
+                    </div>
+                    <!-- Floral ceramic clamp clipping the top of the paper -->
+                    <div class="hero-paper-clip" aria-hidden="true">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-10.png" alt="Decorative floral ceramic clip"
+                            class="hero-clip-img" />
+                    </div>
+                </div>
+
+                <!-- Interactive Collage Elements (Scrapbook Stickers with Cursor Avoidance) -->
+
+                <!-- 1. Vintage Keyboard (Upper-left) -->
+                <div class="hero-item hero-item--keyboard" data-base-rot="-18" data-factor="1.0" data-rot-factor="0.8"
+                    data-rot-dir="-1" title="Vintage synthesizer">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-13.png"
+                            alt="Vintage Yamaha HandySound keyboard synthesizer" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 2. Oregano Stamp (Upper-center-left) -->
+                <div class="hero-item hero-item--stamp" data-base-rot="6" data-factor="1.2" data-rot-factor="1.1"
+                    data-rot-dir="1" title="Oregano postage stamp">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-07.png"
+                            alt="Oregano 29 USA vintage postage stamp" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 3. Star-head Figurine (Middle-left) -->
+                <div class="hero-item hero-item--star-char" data-base-rot="-2" data-factor="1.1" data-rot-factor="0.9"
+                    data-rot-dir="1" title="Star character figurine">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-08.png"
+                            alt="Star-head character figurine with red shirt and glasses" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 4. Vintage Camera (Left) -->
+                <div class="hero-item hero-item--camera" data-base-rot="-13" data-factor="0.95" data-rot-factor="0.8"
+                    data-rot-dir="-1" title="Vintage camera">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-19.png" alt="Vintage brown leather camera"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 5. Wired Earphones (Lower-left) -->
+                <div class="hero-item hero-item--earphones" data-base-rot="-6" data-factor="1.15" data-rot-factor="1.0"
+                    data-rot-dir="1" title="Earphones">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-18.png" alt="White wired earphones"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 6. Reclining Smiski (Lower-left) -->
+                <div class="hero-item hero-item--smiski" data-base-rot="-5" data-factor="1.1" data-rot-factor="0.8"
+                    data-rot-dir="-1" title="Smiski with glasses">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-14.png"
+                            alt="Reclining Smiski figurine wearing glasses" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 7. Pink & Yellow Orchid (Lower-left-center) -->
+                <div class="hero-item hero-item--orchid" data-base-rot="-10" data-factor="1.25" data-rot-factor="1.2"
+                    data-rot-dir="1" title="Orchid flower">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-20.png" alt="Pink and yellow orchid flower"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 8. Red Anthurium Flowers (Bottom-center) -->
+                <div class="hero-item hero-item--anthurium" data-base-rot="22" data-factor="1.0" data-rot-factor="0.9"
+                    data-rot-dir="1" title="Red anthurium flowers">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-09.png"
+                            alt="Two red anthurium heart-shaped flowers" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 9. Dancing Shin-chan (Upper-right) -->
+                <div class="hero-item hero-item--shinchan" data-base-rot="12" data-factor="1.2" data-rot-factor="1.3"
+                    data-rot-dir="1" title="Shin-chan figurine">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-11.png"
+                            alt="Dancing Shin-chan character figurine" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 10. Illustrated Mug (Upper far-right) -->
+                <div class="hero-item hero-item--mug" data-base-rot="-18" data-factor="0.95" data-rot-factor="0.8"
+                    data-rot-dir="-1" title="Illustrated mug">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-12.png"
+                            alt="Illustrated ceramic mug with big eyes" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 11. Heart-cutout Apple (Middle-right) -->
+                <div class="hero-item hero-item--apple" data-base-rot="6" data-factor="1.15" data-rot-factor="1.0"
+                    data-rot-dir="-1" title="Heart apple">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-16.png"
+                            alt="Red apple with carved heart center" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 12. Decorated Mixtape CD (Lower-right) -->
+                <div class="hero-item hero-item--cd" data-base-rot="-8" data-factor="0.9" data-rot-factor="0.7"
+                    data-rot-dir="1" title="Mixtape CD">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-15.png"
+                            alt="Decorated mixtape CD with stickers" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 13. Knitted Yellow Star Patch (Lower center-right) -->
+                <div class="hero-item hero-item--star-patch" data-base-rot="4" data-factor="1.2" data-rot-factor="1.1"
+                    data-rot-dir="1" title="Smiley day star patch">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-17.png"
+                            alt="Knitted yellow star reading have a smiley day" class="hero-item-img" />
+                    </div>
+                </div>
+
+                <!-- 14-17. Embroidered Letters LAEL (Bottom-right below CD) -->
+                <div class="hero-item hero-item--letter-l1" data-base-rot="-8" data-factor="1.2" data-rot-factor="1.2"
+                    data-rot-dir="-1" title="Letter L">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-21.png" alt="Embroidered letter L"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+                <div class="hero-item hero-item--letter-a" data-base-rot="4" data-factor="1.2" data-rot-factor="1.2"
+                    data-rot-dir="1" title="Letter A">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-22.png" alt="Embroidered letter A"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+                <div class="hero-item hero-item--letter-e" data-base-rot="11" data-factor="1.2" data-rot-factor="1.2"
+                    data-rot-dir="1" title="Letter E">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-23.png" alt="Embroidered letter E"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+                <div class="hero-item hero-item--letter-l2" data-base-rot="-13" data-factor="1.2" data-rot-factor="1.2"
+                    data-rot-dir="-1" title="Letter L">
+                    <div class="hero-item-inner">
+                        <img src="asset/image/HOME-PAGE/home_page1_element-24.png" alt="Embroidered letter L"
+                            class="hero-item-img" />
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+           3. About Section: Interactive Toy Blister Card Scrapbook (Sky Background)
+           ========================================================================== -->
+        <section id="about" class="portfolio-section about-section"
+            aria-label="About Lael — Interactive Scrapbook Card">
+            <div class="about-stage-wrapper">
+
+                <!-- Left: Action Figure / Toy Blister Packaging Card -->
+                <div class="blister-card" id="blister-card">
+
+                    <!-- Top Euro-Slot Hanger Tab -->
+                    <div class="blister-hanger-tab" aria-hidden="true">
+                        <div class="blister-hanger-slot"></div>
+                    </div>
+
+                    <!-- Card Header: Barcode, Serba-Serbi Title, and Logotype -->
+                    <div class="blister-card-header">
+                        <div class="blister-barcode-box" aria-hidden="true">
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line"></span>
+                            <span class="barcode-line thin"></span>
+                            <span class="barcode-line wide"></span>
+                            <span class="barcode-line"></span>
+                        </div>
+
+                        <h2 class="blister-title-text">
+                            <span class="serba-word">Serba</span>
+                            <span class="serbi-word">-Serbi</span>
+                        </h2>
+                        <div class="blister-header-logo-wrap">
+                            <img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="Lael logotype" class="blister-header-logo" loading="lazy" decoding="async" />
+                        </div>
+                    </div>
+
+                    <!-- Card Body Grid -->
+                    <div class="blister-card-body">
+
+                        <!-- Left Column: Cookie, Coffee, Tools, Bio Card -->
+                        <div class="blister-col-left">
+
+                            <!-- Top Row: Cookie & Coffee Stack (Left) + Current Portrait (Right) -->
+                            <div class="blister-top-row">
+
+                                <div class="blister-mini-col">
+                                    <!-- 1. Chocolate Chip Cookie Flip Card -->
+                                    <div class="blister-slot-box slot-cookie">
+                                        <div class="about-flip-card flip-card--cookie" data-card-id="cookie"
+                                            role="button" tabindex="0"
+                                            aria-label="Chocolate Chip Cookie photograph. Click to flip for secret note."
+                                            aria-pressed="false">
+                                            <div class="flip-card-inner">
+                                                <div class="flip-card-face flip-card-front">
+                                                    <img src="asset/image/ABOUT/About_page_element2.png"
+                                                        alt="Chocolate chip cookie" class="card-front-img cookie-img" loading="lazy" decoding="async" />
+                                                    <span class="card-flip-cue" aria-hidden="true">↻</span>
+                                                </div>
+                                                <div class="flip-card-face flip-card-back cookie-back">
+                                                    <p class="back-message-text">Cookies itu enak banget ♡</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- 2. Iced Coffee Flip Card -->
+                                    <div class="blister-slot-box slot-coffee">
+                                        <div class="about-flip-card flip-card--coffee" data-card-id="coffee"
+                                            role="button" tabindex="0"
+                                            aria-label="Iced Coffee photograph. Click to flip for secret note."
+                                            aria-pressed="false">
+                                            <div class="flip-card-inner">
+                                                <div class="flip-card-face flip-card-front">
+                                                    <img src="asset/image/ABOUT/About_page_element3.png"
+                                                        alt="Iced caramel coffee" class="card-front-img coffee-img" loading="lazy" decoding="async" />
+                                                    <span class="card-flip-cue" aria-hidden="true">↻</span>
+                                                </div>
+                                                <div class="flip-card-face flip-card-back coffee-back">
+                                                    <p class="back-message-text">Lael suka minum kopi ♡</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Current Portrait Card (Selfie) -->
+                                <div class="blister-portrait-box">
+                                    <div class="about-flip-card flip-card--photo photo-selfie" data-card-id="selfie"
+                                        role="button" tabindex="0"
+                                        aria-label="Selfie photograph of Lael. Click to flip." aria-pressed="false">
+                                        <div class="flip-card-inner">
+                                            <div class="flip-card-face flip-card-front">
+                                                <img src="asset/image/ABOUT/About_page_element7.png" alt="Lael sekarang"
+                                                    class="polaroid-img" loading="lazy" decoding="async" />
+                                                <div class="caption-sticker sticker-selfie" aria-hidden="true">
+                                                    <span>ini Lael sekarang!</span>
+                                                </div>
+                                                <span class="card-flip-cue" aria-hidden="true">↻</span>
+                                            </div>
+                                            <div class="flip-card-face flip-card-back photo-back">
+                                                <p class="photo-back-text">Halo dari Lael sekarang! Masih suka eksplor
+                                                    hal-hal seru ✦</p>
+                                                <span class="photo-back-hint">tap to flip back</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- 3. Software Tool Icons Pill (Ai, Ps, Canva) -->
+                            <div class="blister-tools-pill">
+                                <!-- Ai Flip Card -->
+                                <div class="about-flip-card flip-card--tool" data-card-id="illustrator" role="button"
+                                    tabindex="0" aria-label="Adobe Illustrator icon. Click to flip."
+                                    aria-pressed="false">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-face flip-card-front">
+                                            <img src="asset/image/ABOUT/About_page_element4.png" alt="Adobe Illustrator"
+                                                class="tool-icon-img" loading="lazy" decoding="async" />
+                                        </div>
+                                        <div class="flip-card-face flip-card-back tool-back">
+                                            <p class="tool-back-text">Ilustrasi &amp; artwork ✦</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Ps Flip Card -->
+                                <div class="about-flip-card flip-card--tool" data-card-id="photoshop" role="button"
+                                    tabindex="0" aria-label="Adobe Photoshop icon. Click to flip." aria-pressed="false">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-face flip-card-front">
+                                            <img src="asset/image/ABOUT/About_page_element5.png" alt="Adobe Photoshop"
+                                                class="tool-icon-img" loading="lazy" decoding="async" />
+                                        </div>
+                                        <div class="flip-card-face flip-card-back tool-back">
+                                            <p class="tool-back-text">Edit foto &amp; visual ✦</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Canva Flip Card -->
+                                <div class="about-flip-card flip-card--tool" data-card-id="canva" role="button"
+                                    tabindex="0" aria-label="Canva icon. Click to flip." aria-pressed="false">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-face flip-card-front">
+                                            <img src="asset/image/ABOUT/About_page_element6.png" alt="Canva"
+                                                class="tool-icon-img" loading="lazy" decoding="async" />
+                                        </div>
+                                        <div class="flip-card-face flip-card-back tool-back">
+                                            <p class="tool-back-text">Desain cepat &amp; seru ✦</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 4. Bio Card (Rounded Red Container with Yellow Text) -->
+                            <div class="blister-bio-card">
+                                <p class="bio-intro-line">Kenalin, Aku Lael</p>
+                                <p class="bio-body-text">
+                                    Dulu aku suka naik kuda,<br />
+                                    sekarang aku suka mendesain.<br />
+                                    Sepertinya, aku memang nggak<br />
+                                    bisa diam kalau ada hal baru<br />
+                                    untuk dicoba!
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- Right Column: Deep Red Tray with 3 Photographs -->
+                        <div class="blister-photo-tray">
+
+                            <!-- Photo with Mama (Top, Large & Prominent) -->
+                            <div class="tray-photo-mama-wrap">
+                                <div class="about-flip-card flip-card--photo photo-mama" data-card-id="mama"
+                                    role="button" tabindex="0"
+                                    aria-label="Photograph of young Lael with her mother. Click to flip."
+                                    aria-pressed="false">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-face flip-card-front">
+                                            <img src="asset/image/ABOUT/About_page_element8.png"
+                                                alt="Lael dan mama 12 tahun yang lalu" class="polaroid-img" loading="lazy" decoding="async" />
+                                            <span class="card-flip-cue" aria-hidden="true">↻</span>
+                                        </div>
+                                        <div class="flip-card-face flip-card-back photo-back">
+                                            <p class="photo-back-text">12 tahun lalu bersama Mama tercinta ♡
+                                                Waktu
+                                                cepat berlalu ya!</p>
+                                            <span class="photo-back-hint">tap to flip back</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Handwritten Doodle Caption & Arrow pointing to photo with Mama -->
+                            <div class="mama-caption-arrow" aria-hidden="true">
+                                <svg class="doodle-arrow-svg" viewBox="0 0 54 48" fill="none" stroke="#fed74c"
+                                    stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M 44 38 C 22 42 12 28 16 8" />
+                                    <polyline points="8 14 16 8 22 14" />
+                                </svg>
+                                <p class="mama-caption-text">
+                                    ini Lael<br />
+                                    dan mama<br />
+                                    12 tahun<br />
+                                    yang lalu
+                                </p>
+                            </div>
+
+                            <!-- Bottom Layered Photos: Horse & Playground -->
+                            <div class="tray-bottom-photos">
+                                <!-- Horse Riding Photo (Bottom-Left) -->
+                                <div class="tray-photo-horse-wrap">
+                                    <div class="about-flip-card flip-card--photo photo-horse" data-card-id="horse"
+                                        role="button" tabindex="0"
+                                        aria-label="Photograph of young Lael riding a pony. Click to flip."
+                                        aria-pressed="false">
+                                        <div class="flip-card-inner">
+                                            <div class="flip-card-face flip-card-front">
+                                                <img src="asset/image/ABOUT/About_page_element9.png"
+                                                    alt="Young Lael riding a horse" class="polaroid-img" loading="lazy" decoding="async" />
+                                                <span class="card-flip-cue" aria-hidden="true">↻</span>
+                                            </div>
+                                            <div class="flip-card-face flip-card-back photo-back">
+                                                <p class="photo-back-text">Dulu cita-citanya jadi penunggang kuda
+                                                    handal ✦</p>
+                                                <span class="photo-back-hint">tap to flip back</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Playground Toy Ride Photo (Bottom-Right) -->
+                                <div class="tray-photo-playground-wrap">
+                                    <div class="about-flip-card flip-card--photo photo-playground"
+                                        data-card-id="playground" role="button" tabindex="0"
+                                        aria-label="Photograph of toddler Lael on a toy ride. Click to flip."
+                                        aria-pressed="false">
+                                        <div class="flip-card-inner">
+                                            <div class="flip-card-face flip-card-front">
+                                                <img src="asset/image/ABOUT/About_page_element10.png"
+                                                    alt="Toddler Lael on a playground toy ride" class="polaroid-img" loading="lazy" decoding="async" />
+                                                <span class="card-flip-cue" aria-hidden="true">↻</span>
+                                            </div>
+                                            <div class="flip-card-face flip-card-back photo-back">
+                                                <p class="photo-back-text">Dari kecil emang nggak bisa diam kalau
+                                                    ada
+                                                    mainan! ✦</p>
+                                                <span class="photo-back-hint">tap to flip back</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Blister Card Gloss Highlight Overlay -->
+                    <div class="blister-plastic-gloss" aria-hidden="true"></div>
+                </div>
+
+                <!-- Right: Greeting Title & Rotating Red Lael Logotype -->
+                <div class="about-greeting-side">
+                    <h2 class="about-greeting-text">Halooo! Aku</h2>
+                    <div class="about-rotating-logo-wrap" title="Lael">
+                        <img src="asset/image/LOGOGRAM/LOGOTYPE.png" alt="Lael logotype" class="about-rotating-logo"
+                            id="about-rotating-logo" loading="lazy" decoding="async" />
+                    </div>
+                    <div class="about-work-cta-wrap">
+                        <a href="#project" class="btn-about-to-work" aria-label="Lihat portofolio karya desain Lael">
+                            <span>WANNA SEE THE WORK? →</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+               3.5. Experience Section: Perjalanan Lael Menuju Istana Emas (Interactive Journey Map)
+               ========================================================================== -->
+        <section id="experience" class="portfolio-section exp-journey-section"
+            aria-label="Experience Journey: Perjalanan Menuju Istana Emas">
+            <div class="exp-journey-header">
+                <div class="exp-journey-badge">
+                    <span>★ PETA PETUALANGAN ★</span>
+                </div>
+                <h2 class="exp-journey-title">Perjalanan Lael Menuju Istana Emas</h2>
+                <p class="exp-journey-subtitle">Dari satu pengalaman ke pengalaman lainnya,
+                    sedikit demi sedikit membentuk Lael yang kamu temui hari ini.</p>
+
+                <!-- Progress Indicator Bar -->
+                <div class="exp-progress-tracker" id="expProgressTracker">
+                    <button type="button" class="progress-node is-active" data-step="0">
+                        <svg class="pnode-mini-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                            <path d="M 2,7 L 8,2 L 14,7 L 14,14 L 2,14 Z" fill="#AF1F24" stroke="#232720"
+                                stroke-width="1.2" stroke-linejoin="round" />
+                            <rect x="6.5" y="9.5" width="3" height="4.5" fill="#F5D45A" />
+                        </svg>
+                        <span>Rumah</span>
+                    </button>
+                    <span class="progress-sep" aria-hidden="true">→</span>
+                    <button type="button" class="progress-node" data-step="1">Tapak 01</button>
+                    <span class="progress-sep" aria-hidden="true">→</span>
+                    <button type="button" class="progress-node" data-step="2">Tapak 02</button>
+                    <span class="progress-sep" aria-hidden="true">→</span>
+                    <button type="button" class="progress-node" data-step="3">Tapak 03</button>
+                    <span class="progress-sep" aria-hidden="true">→</span>
+                    <button type="button" class="progress-node" data-step="4">Tapak 04</button>
+                    <span class="progress-sep" aria-hidden="true">→</span>
+                    <button type="button" class="progress-node" data-step="5">
+                        <svg class="pnode-mini-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                            <rect x="3" y="6" width="10" height="9" fill="#F5D45A" stroke="#232720"
+                                stroke-width="1.2" />
+                            <path d="M 2,6 L 4.5,2 L 7,6 M 9,6 L 11.5,2 L 14,6" fill="#AF1F24" stroke="#232720"
+                                stroke-width="1" />
+                            <path d="M 6.5,6 L 8,3 L 9.5,6" fill="#FEEAA8" stroke="#232720" stroke-width="1" />
+                        </svg>
+                        <span>Istana</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- THE INTERACTIVE MAP BOARD -->
+            <div class="exp-map-board" id="expMapBoard" role="region" aria-label="Peta Petualangan Lael">
+                <div class="map-washi-tape map-washi-tape--top-left" aria-hidden="true"></div>
+                <div class="map-washi-tape map-washi-tape--top-right" aria-hidden="true"></div>
+
+                <svg class="exp-map-svg" viewBox="0 0 1100 600" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="hillGrad1" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#EBF4DF" stop-opacity="0.8" />
+                            <stop offset="100%" stop-color="#DEF0CB" stop-opacity="0.5" />
+                        </linearGradient>
+                        <linearGradient id="hillGrad2" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#FFF5D9" stop-opacity="0.7" />
+                            <stop offset="100%" stop-color="#FDEBC2" stop-opacity="0.4" />
+                        </linearGradient>
+                    </defs>
+
+                    <path d="M 0,480 Q 250,380 500,440 T 1100,420 L 1100,600 L 0,600 Z" fill="url(#hillGrad1)" />
+                    <path d="M 0,350 Q 300,260 600,320 T 1100,280 L 1100,600 L 0,600 Z" fill="url(#hillGrad2)"
+                        opacity="0.6" />
+
+                    <g opacity="0.5" fill="#FFFDF8" stroke="#CBD5E1" stroke-width="1.5">
+                        <path d="M 120,80 Q 140,60 165,80 Q 190,65 210,85 Q 220,110 190,115 Q 120,120 120,80 Z" />
+                        <path d="M 680,60 Q 700,40 725,60 Q 750,45 770,65 Q 780,90 750,95 Q 680,100 680,60 Z" />
+                    </g>
+
+                    <g stroke="#232720" stroke-width="1.5" stroke-linecap="round">
+                        <circle cx="210" cy="300" r="14" fill="#96BA7B" />
+                        <path d="M 210,314 L 210,328" stroke-width="2.5" />
+                        <circle cx="410" cy="140" r="12" fill="#F4D35E" />
+                        <path d="M 410,152 L 410,164" stroke-width="2.5" />
+                        <circle cx="710" cy="390" r="15" fill="#96BA7B" />
+                        <path d="M 710,405 L 710,420" stroke-width="2.5" />
+                        <path d="M 920,180 L 924,192 L 936,196 L 924,200 L 920,212 L 916,200 L 904,196 L 916,192 Z"
+                            fill="#F4D35E" stroke="#232720" stroke-width="1" />
+                        <path
+                            d="M 1030,220 L 1033,230 L 1043,233 L 1033,236 L 1030,246 L 1027,236 L 1017,233 L 1027,230 Z"
+                            fill="#F4D35E" stroke="#232720" stroke-width="1" />
+                    </g>
+
+                    <path id="adventureTrailPath"
+                        d="M 110,440 C 180,440 210,330 280,330 C 350,330 380,180 470,180 C 560,180 570,360 650,360 C 720,360 720,190 790,190 C 860,190 890,290 970,290"
+                        fill="none" stroke="#AF1F24" stroke-width="5" stroke-linecap="round" stroke-dasharray="8,12"
+                        opacity="0.85" />
+                    <path
+                        d="M 110,440 C 180,440 210,330 280,330 C 350,330 380,180 470,180 C 560,180 570,360 650,360 C 720,360 720,190 790,190 C 860,190 890,290 970,290"
+                        fill="none" stroke="#F4D35E" stroke-width="10" stroke-linecap="round" opacity="0.35" />
+                </svg>
+
+                <!-- LANDMARKS -->
+                <button type="button" class="map-landmark is-active" id="lmRumah" style="left: 10%; top: 73%;"
+                    data-step="0">
+                    <div class="landmark-icon-wrap landmark-icon-wrap--house">
+                        <svg class="landmark-art landmark-art--house" viewBox="0 0 64 64" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Rumah Lael Titik Awal">
+                            <!-- Chimney smoke -->
+                            <path d="M 45,13 Q 48,8 44,5 Q 40,2 45,0" fill="none" stroke="#94A3B8" stroke-width="2.2"
+                                stroke-linecap="round" />
+                            <!-- Chimney -->
+                            <rect x="41" y="13" width="7" height="11" fill="#781216" stroke="#232720" stroke-width="2"
+                                stroke-linejoin="round" />
+                            <!-- House Body -->
+                            <rect x="12" y="27" width="40" height="27" rx="3" fill="#FFFDF8" stroke="#232720"
+                                stroke-width="2.4" stroke-linejoin="round" />
+                            <!-- Gable Roof -->
+                            <path d="M 8,28 L 32,9 L 56,28 Z" fill="#AF1F24" stroke="#232720" stroke-width="2.4"
+                                stroke-linejoin="round" stroke-linecap="round" />
+                            <path d="M 16,28 L 32,15 L 48,28" fill="none" stroke="#F5D45A" stroke-width="1.6"
+                                stroke-dasharray="3,3" />
+                            <!-- Attic Star -->
+                            <path d="M 32,18 L 33,21 L 36,22 L 33,23 L 32,26 L 31,23 L 28,22 L 31,21 Z" fill="#F5D45A"
+                                stroke="#232720" stroke-width="0.8" />
+                            <!-- Arched Door -->
+                            <path d="M 26,37 Q 32,32 38,37 L 38,54 L 26,54 Z" fill="#F5D45A" stroke="#232720"
+                                stroke-width="2" stroke-linejoin="round" />
+                            <circle cx="35" cy="46" r="1.3" fill="#232720" />
+                            <!-- Window -->
+                            <rect x="15" y="34" width="8" height="9" rx="1.5" fill="#DEF0CB" stroke="#232720"
+                                stroke-width="1.8" />
+                            <line x1="19" y1="34" x2="19" y2="43" stroke="#232720" stroke-width="1.2" />
+                            <line x1="15" y1="38.5" x2="23" y2="38.5" stroke="#232720" stroke-width="1.2" />
+                            <!-- Garden Shrubs -->
+                            <circle cx="11" cy="53" r="4.2" fill="#96BA7B" stroke="#232720" stroke-width="1.6" />
+                            <circle cx="53" cy="53" r="4.2" fill="#96BA7B" stroke="#232720" stroke-width="1.6" />
+                        </svg>
+                        <span class="landmark-badge-status">MULAI!</span>
+                    </div>
+                    <div class="landmark-label-card">
+                        <span class="landmark-title">Rumah Lael</span>
+                        <span class="landmark-year">Titik Awal</span>
+                    </div>
+                </button>
+
+                <button type="button" class="map-landmark is-locked" id="lmCp1" style="left: 25.5%; top: 55%;"
+                    data-step="1">
+                    <div class="landmark-icon-wrap landmark-icon-wrap--hoof">
+                        <svg class="landmark-art landmark-art--hoof" viewBox="0 0 64 64" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Tapak Kuda Mari Membaca 9">
+                            <g transform="translate(32, 33) rotate(-8)">
+                                <path class="hoof-shape"
+                                    d="M -15,14 C -19,8 -20,0 -19,-7 C -18,-17 -11,-24 0,-24 C 11,-24 18,-17 19,-7 C 20,0 19,8 15,14 C 12,18 8,18 7,14 C 7,10 10,2 10,-6 C 10,-12 6,-16 0,-16 C -6,-16 -10,-12 -10,-6 C -10,2 -7,10 -7,14 C -8,18 -12,18 -15,14 Z"
+                                    stroke="#232720" stroke-width="2.4" stroke-linejoin="round"
+                                    stroke-linecap="round" />
+                                <circle class="hoof-detail" cx="-14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="-14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="-11" cy="10" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="11" cy="10" r="1.5" />
+                                <path class="hoof-detail hoof-center"
+                                    d="M 0,-8 L 1.8,-1.8 L 7,0 L 1.8,1.8 L 0,7 L -1.8,1.8 L -7,0 L -1.8,-1.8 Z" />
+                            </g>
+                            <path class="hoof-sparkle hoof-sparkle--1"
+                                d="M 51,11 L 52.5,14.5 L 56,16 L 52.5,17.5 L 51,21 L 49.5,17.5 L 46,16 L 49.5,14.5 Z"
+                                stroke="#232720" stroke-width="0.8" />
+                            <path class="hoof-sparkle hoof-sparkle--2"
+                                d="M 12,48 L 13.2,50.2 L 15.5,51 L 13.2,51.8 L 12,54 L 10.8,51.8 L 8.5,51 L 10.8,50.2 Z"
+                                stroke="#232720" stroke-width="0.6" />
+                        </svg>
+                        <span class="landmark-badge-status">TERKUNCI</span>
+                    </div>
+                    <div class="landmark-label-card">
+                        <span class="landmark-title">Mari Membaca 9</span>
+                        <span class="landmark-year">2025 · DDM</span>
+                    </div>
+                </button>
+
+                <button type="button" class="map-landmark is-locked" id="lmCp2" style="left: 42.7%; top: 30%;"
+                    data-step="2">
+                    <div class="landmark-icon-wrap landmark-icon-wrap--hoof">
+                        <svg class="landmark-art landmark-art--hoof" viewBox="0 0 64 64" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Tapak Kuda Mission Trip SG">
+                            <g transform="translate(32, 33) rotate(7)">
+                                <path class="hoof-shape"
+                                    d="M -15,14 C -19,8 -20,0 -19,-7 C -18,-17 -11,-24 0,-24 C 11,-24 18,-17 19,-7 C 20,0 19,8 15,14 C 12,18 8,18 7,14 C 7,10 10,2 10,-6 C 10,-12 6,-16 0,-16 C -6,-16 -10,-12 -10,-6 C -10,2 -7,10 -7,14 C -8,18 -12,18 -15,14 Z"
+                                    stroke="#232720" stroke-width="2.4" stroke-linejoin="round"
+                                    stroke-linecap="round" />
+                                <circle class="hoof-detail" cx="-14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="-14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="-11" cy="10" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="11" cy="10" r="1.5" />
+                                <path class="hoof-detail hoof-center"
+                                    d="M 0,-8 L 1.8,-1.8 L 7,0 L 1.8,1.8 L 0,7 L -1.8,1.8 L -7,0 L -1.8,-1.8 Z" />
+                            </g>
+                            <path class="hoof-sparkle hoof-sparkle--1"
+                                d="M 51,11 L 52.5,14.5 L 56,16 L 52.5,17.5 L 51,21 L 49.5,17.5 L 46,16 L 49.5,14.5 Z"
+                                stroke="#232720" stroke-width="0.8" />
+                            <path class="hoof-sparkle hoof-sparkle--2"
+                                d="M 12,48 L 13.2,50.2 L 15.5,51 L 13.2,51.8 L 12,54 L 10.8,51.8 L 8.5,51 L 10.8,50.2 Z"
+                                stroke="#232720" stroke-width="0.6" />
+                        </svg>
+                        <span class="landmark-badge-status">TERKUNCI</span>
+                    </div>
+                    <div class="landmark-label-card">
+                        <span class="landmark-title">Mission Trip SG</span>
+                        <span class="landmark-year">2025 · Committee</span>
+                    </div>
+                </button>
+
+                <button type="button" class="map-landmark is-locked" id="lmCp3" style="left: 59%; top: 60%;"
+                    data-step="3">
+                    <div class="landmark-icon-wrap landmark-icon-wrap--hoof">
+                        <svg class="landmark-art landmark-art--hoof" viewBox="0 0 64 64" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Tapak Kuda Spiritual Growth">
+                            <g transform="translate(32, 33) rotate(-6)">
+                                <path class="hoof-shape"
+                                    d="M -15,14 C -19,8 -20,0 -19,-7 C -18,-17 -11,-24 0,-24 C 11,-24 18,-17 19,-7 C 20,0 19,8 15,14 C 12,18 8,18 7,14 C 7,10 10,2 10,-6 C 10,-12 6,-16 0,-16 C -6,-16 -10,-12 -10,-6 C -10,2 -7,10 -7,14 C -8,18 -12,18 -15,14 Z"
+                                    stroke="#232720" stroke-width="2.4" stroke-linejoin="round"
+                                    stroke-linecap="round" />
+                                <circle class="hoof-detail" cx="-14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="-14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="-11" cy="10" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="11" cy="10" r="1.5" />
+                                <path class="hoof-detail hoof-center"
+                                    d="M 0,-8 L 1.8,-1.8 L 7,0 L 1.8,1.8 L 0,7 L -1.8,1.8 L -7,0 L -1.8,-1.8 Z" />
+                            </g>
+                            <path class="hoof-sparkle hoof-sparkle--1"
+                                d="M 51,11 L 52.5,14.5 L 56,16 L 52.5,17.5 L 51,21 L 49.5,17.5 L 46,16 L 49.5,14.5 Z"
+                                stroke="#232720" stroke-width="0.8" />
+                            <path class="hoof-sparkle hoof-sparkle--2"
+                                d="M 12,48 L 13.2,50.2 L 15.5,51 L 13.2,51.8 L 12,54 L 10.8,51.8 L 8.5,51 L 10.8,50.2 Z"
+                                stroke="#232720" stroke-width="0.6" />
+                        </svg>
+                        <span class="landmark-badge-status">TERKUNCI</span>
+                    </div>
+                    <div class="landmark-label-card">
+                        <span class="landmark-title">Spiritual Growth</span>
+                        <span class="landmark-year">2025–2026</span>
+                    </div>
+                </button>
+
+                <button type="button" class="map-landmark is-locked" id="lmCp4" style="left: 71.8%; top: 31.5%;"
+                    data-step="4">
+                    <div class="landmark-icon-wrap landmark-icon-wrap--hoof">
+                        <svg class="landmark-art landmark-art--hoof" viewBox="0 0 64 64" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Tapak Kuda BPH HMDKV UPH">
+                            <g transform="translate(32, 33) rotate(9)">
+                                <path class="hoof-shape"
+                                    d="M -15,14 C -19,8 -20,0 -19,-7 C -18,-17 -11,-24 0,-24 C 11,-24 18,-17 19,-7 C 20,0 19,8 15,14 C 12,18 8,18 7,14 C 7,10 10,2 10,-6 C 10,-12 6,-16 0,-16 C -6,-16 -10,-12 -10,-6 C -10,2 -7,10 -7,14 C -8,18 -12,18 -15,14 Z"
+                                    stroke="#232720" stroke-width="2.4" stroke-linejoin="round"
+                                    stroke-linecap="round" />
+                                <circle class="hoof-detail" cx="-14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="-14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="-11" cy="10" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="-8" r="1.5" />
+                                <circle class="hoof-detail" cx="14" cy="2" r="1.5" />
+                                <circle class="hoof-detail" cx="11" cy="10" r="1.5" />
+                                <path class="hoof-detail hoof-center"
+                                    d="M 0,-8 L 1.8,-1.8 L 7,0 L 1.8,1.8 L 0,7 L -1.8,1.8 L -7,0 L -1.8,-1.8 Z" />
+                            </g>
+                            <path class="hoof-sparkle hoof-sparkle--1"
+                                d="M 51,11 L 52.5,14.5 L 56,16 L 52.5,17.5 L 51,21 L 49.5,17.5 L 46,16 L 49.5,14.5 Z"
+                                stroke="#232720" stroke-width="0.8" />
+                            <path class="hoof-sparkle hoof-sparkle--2"
+                                d="M 12,48 L 13.2,50.2 L 15.5,51 L 13.2,51.8 L 12,54 L 10.8,51.8 L 8.5,51 L 10.8,50.2 Z"
+                                stroke="#232720" stroke-width="0.6" />
+                        </svg>
+                        <span class="landmark-badge-status">TERKUNCI</span>
+                    </div>
+                    <div class="landmark-label-card">
+                        <span class="landmark-title">BPH HMDKV UPH</span>
+                        <span class="landmark-year">2025–2027</span>
+                    </div>
+                </button>
+
+                <button type="button" class="map-landmark map-landmark--palace is-locked" id="lmPalace"
+                    style="left: 88.2%; top: 48%;" data-step="5">
+                    <div class="landmark-icon-wrap landmark-icon-wrap--palace">
+                        <svg class="landmark-art landmark-art--palace" viewBox="0 0 80 80" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" aria-label="Istana Emas Tujuan Akhir">
+                            <path class="palace-sparkle"
+                                d="M 14,14 L 15.5,18 L 19,19.5 L 15.5,21 L 14,25 L 12.5,21 L 9,19.5 L 12.5,18 Z"
+                                fill="#F5D45A" stroke="#232720" stroke-width="0.8" />
+                            <path class="palace-sparkle"
+                                d="M 68,16 L 69.5,19.5 L 73,21 L 69.5,22.5 L 68,26 L 66.5,22.5 L 63,21 L 66.5,19.5 Z"
+                                fill="#F5D45A" stroke="#232720" stroke-width="0.8" />
+                            <!-- Left Tower -->
+                            <rect x="12" y="32" width="14" height="34" rx="2" fill="#FEEAA8" stroke="#232720"
+                                stroke-width="2.2" stroke-linejoin="round" />
+                            <path d="M 9,33 L 19,12 L 29,33 Z" fill="#AF1F24" stroke="#232720" stroke-width="2.2"
+                                stroke-linejoin="round" />
+                            <path d="M 19,12 L 19,5 L 11,8 L 19,11" fill="#F5D45A" stroke="#232720"
+                                stroke-width="1.2" />
+                            <rect x="16" y="40" width="6" height="8" rx="3" fill="#2E0A0D" />
+                            <!-- Right Tower -->
+                            <rect x="54" y="32" width="14" height="34" rx="2" fill="#FEEAA8" stroke="#232720"
+                                stroke-width="2.2" stroke-linejoin="round" />
+                            <path d="M 51,33 L 61,12 L 71,33 Z" fill="#AF1F24" stroke="#232720" stroke-width="2.2"
+                                stroke-linejoin="round" />
+                            <path d="M 61,12 L 61,5 L 69,8 L 61,11" fill="#F5D45A" stroke="#232720"
+                                stroke-width="1.2" />
+                            <rect x="58" y="40" width="6" height="8" rx="3" fill="#2E0A0D" />
+                            <!-- Central Keep -->
+                            <rect x="22" y="36" width="36" height="30" fill="#F5D45A" stroke="#232720"
+                                stroke-width="2.2" stroke-linejoin="round" />
+                            <path
+                                d="M 23,36 L 23,31 L 28,31 L 28,36 L 33,36 L 33,31 L 38,31 L 38,36 L 42,36 L 42,31 L 47,31 L 47,36 L 52,36 L 52,31 L 57,31 L 57,36"
+                                fill="#F5D45A" stroke="#232720" stroke-width="2" stroke-linejoin="round" />
+                            <path d="M 31,31 L 40,8 L 49,31 Z" fill="#FEEAA8" stroke="#232720" stroke-width="2.2"
+                                stroke-linejoin="round" />
+                            <path d="M 40,4 L 41.5,7 L 44,8 L 41.5,9 L 40,12 L 38.5,9 L 36,8 L 38.5,7 Z" fill="#AF1F24"
+                                stroke="#232720" stroke-width="0.8" />
+                            <!-- Gatehouse Arch -->
+                            <path d="M 32,50 Q 40,42 48,50 L 48,66 L 32,66 Z" fill="#781216" stroke="#232720"
+                                stroke-width="2" />
+                            <circle cx="40" cy="49" r="2" fill="#F5D45A" />
+                        </svg>
+                        <span class="landmark-badge-status">TUJUAN</span>
+                    </div>
+                    <div class="landmark-label-card">
+                        <span class="landmark-title">Istana Emas</span>
+                        <span class="landmark-year">
+                            PHOTOBOOTH
+                            <svg class="camera-mini-svg" viewBox="0 0 16 14" width="14" height="12" aria-hidden="true">
+                                <rect x="1" y="3" width="14" height="10" rx="2" fill="#AF1F24" stroke="#232720"
+                                    stroke-width="1.2" />
+                                <path d="M 5,3 L 6.5,1 L 9.5,1 L 11,3 Z" fill="#AF1F24" stroke="#232720"
+                                    stroke-width="1.2" />
+                                <circle cx="8" cy="8" r="2.8" fill="#FFFDF8" stroke="#232720" stroke-width="1" />
+                                <circle cx="8" cy="8" r="1.3" fill="#232720" />
+                                <circle cx="12" cy="5" r="0.8" fill="#F5D45A" />
+                            </svg>
+                        </span>
+                    </div>
+                </button>
+
+                <!-- PONY RIDER MARKER -->
+                <div class="map-rider-marker is-trotting" id="mapRiderMarker" style="left: 10%; top: 73%;">
+                    <div id="ponyRiderSpriteBox"></div>
+                </div>
+
+                <!-- FAST CV BUTTON & WORK CTA -->
+                <button type="button" class="btn-fast-cv" id="btnOpenCvModal" aria-label="Buka ringkasan CV">
+
+                    <span>MAU YANG CEPAT? → <strong>LIHAT CV</strong></span>
+                </button>
+                <a href="#project" class="btn-fast-projects" id="btnExperienceToProjects"
+                    aria-label="Lihat karya desain di sepanjang perjalanan">
+
+                    <span>SEE WHAT I MADE ALONG THE WAY →</span>
+                </a>
+            </div>
+
+            <!-- MODALS -->
+            <div class="exp-modal-backdrop" id="expModalBackdrop" role="dialog" aria-modal="true">
+                <div class="exp-modal-card">
+                    <button type="button" class="exp-modal-close-btn" id="expModalCloseBtn"
+                        aria-label="Tutup petualangan">✕</button>
+                    <div id="expModalDynamicContent"></div>
+                </div>
+            </div>
+
+            <!-- EXPERIENCE PHOTO LIGHTBOX / GALLERY POP-UP -->
+            <div class="exp-lightbox-backdrop" id="expLightboxBackdrop" role="dialog" aria-modal="true"
+                aria-label="Dokumentasi Foto Pengalaman" hidden>
+                <div class="exp-lightbox-card">
+                    <button type="button" class="exp-lightbox-close-btn" id="expLightboxCloseBtn"
+                        aria-label="Tutup foto besar (ESC)">✕</button>
+
+                    <div class="exp-lightbox-top-bar">
+                        <div class="exp-lightbox-meta">
+                            <span class="exp-lightbox-badge">DOKUMENTASI RESMI</span>
+                            <h3 class="exp-lightbox-exp-title" id="expLightboxExpTitle">Mari Membaca 9</h3>
+                        </div>
+                        <div class="exp-lightbox-counter-pill" id="expLightboxCounter">1 / 1</div>
+                    </div>
+
+                    <div class="exp-lightbox-viewer">
+                        <button type="button" class="exp-lightbox-arrow exp-lightbox-arrow--prev"
+                            id="expLightboxArrowPrev" aria-label="Foto sebelumnya (←)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+
+                        <div class="exp-lightbox-image-stage">
+                            <img src="" alt="" class="exp-lightbox-img" id="expLightboxImg">
+                        </div>
+
+                        <button type="button" class="exp-lightbox-arrow exp-lightbox-arrow--next"
+                            id="expLightboxArrowNext" aria-label="Foto selanjutnya (→)">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="exp-lightbox-caption-box">
+                        <h4 class="exp-lightbox-img-title" id="expLightboxImgTitle">Judul Foto</h4>
+                        <p class="exp-lightbox-img-caption" id="expLightboxImgCaption">Keterangan foto</p>
+                    </div>
+
+                    <div class="exp-lightbox-thumbs-strip" id="expLightboxThumbsStrip">
+                        <!-- Rendered dynamically by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ==========================================================================
+           2. Project Showcase Section: Circular Film Reel Archive & Editorial Preview
+           ========================================================================== -->
+        <section id="project" class="portfolio-section project-showcase-section" aria-labelledby="project-title">
+            <!-- Main Interactive Project Stage -->
+            <div class="project-stage">
+
+                <!-- Left: Circular Film Reel Selector (Desktop) -->
+                <div class="reel-selector-area" id="reel-selector-area" aria-label="Circular project selector">
+
+                    <!-- Stationary View-Master Viewer Mount / Left Bracket -->
+                    <div class="reel-viewer-bracket" aria-hidden="true">
+                        <div class="bracket-spine">
+                            <span class="bracket-eyelet"></span>
+                            <span class="bracket-eyelet"></span>
+                            <span class="bracket-eyelet"></span>
+                            <span class="bracket-eyelet"></span>
+                        </div>
+                        <div class="bracket-flange">
+                            <span class="bracket-flange-stitch"></span>
+                            <span class="bracket-flange-eyelet"></span>
+                        </div>
+                    </div>
+
+                    <!-- Proportional Desktop Scaler Wrapper for Rotating Film Reel Wheel -->
+                    <div class="reel-wheel-scaler">
+                        <!-- Rotating Film Reel Wheel -->
+                        <div class="film-reel-wheel" id="film-reel-wheel" role="region"
+                            aria-label="Film reel with 7 projects. Drag to rotate or click a project frame.">
+
+                            <!-- View-Master Outer Rim Teeth & Notches (SVG) -->
+                            <svg class="reel-svg-rim" viewBox="0 0 880 880" aria-hidden="true">
+                                <defs>
+                                    <radialGradient id="reelGrad" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" stop-color="#a6c78c" />
+                                        <stop offset="70%" stop-color="#96ba7b" />
+                                        <stop offset="100%" stop-color="#84a66a" />
+                                    </radialGradient>
+                                    <filter id="reelShadow" x="-10%" y="-10%" width="120%" height="120%">
+                                        <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1e2417"
+                                            flood-opacity="0.28" />
+                                    </filter>
+                                </defs>
+
+                                <!-- Main Green Disc Base -->
+                                <circle cx="440" cy="440" r="416" fill="url(#reelGrad)" filter="url(#reelShadow)" />
+
+                                <!-- Concentric Bevel Rings -->
+                                <circle cx="440" cy="440" r="414" fill="none" stroke="#b4d59a" stroke-width="2.5" />
+                                <circle cx="440" cy="440" r="390" fill="none" stroke="rgba(0,0,0,0.08)"
+                                    stroke-width="2" />
+                                <circle cx="440" cy="440" r="210" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="2"
+                                    stroke-dasharray="6 4" />
+
+                                <!-- View-Master Perimeter Gear Teeth (21 teeth around circumference) -->
+                                <g class="reel-gear-teeth" id="reel-gear-teeth">
+                                    <!-- Generated / styled in SVG -->
+                                </g>
+                            </svg>
+
+                            <!-- Center Stationary / Hub Indicator -->
+                            <div class="reel-hub" id="reel-hub">
+                                <div class="reel-hub-paper">
+                                    <div class="reel-hub-stitch"></div>
+                                    <div class="reel-hub-content">
+                                        <span class="hub-label-my">My</span>
+                                        <span class="hub-label-project">Project</span>
+                                        <span class="hub-pointer-arrow" aria-hidden="true">➔</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 7 Project Slots (Rendered by JS / Fallback HTML) -->
+                            <div class="reel-slots-wrap" id="reel-slots-wrap">
+                                <!-- Injected by JS -->
+                            </div>
+
+                            <!-- Accessible & Crawlable Links for Search Engines -->
+                            <nav class="project-crawlable-links visually-hidden"
+                                aria-label="Semua Proyek Desain Lael Putriyadi">
+                                <a href="projects/jakarta-fair/">Jakarta Fair 2026</a>
+                                <a href="projects/mayang-sari/">Mayang Sari: Love Layer</a>
+                                <a href="projects/lael-personal-branding/">Lael: Personal Branding</a>
+                                <a href="projects/art-deco-batik-infographic/">Infografis Art Deco & Batik Indonesia</a>
+                                <a href="projects/terbuang-dalam-waktu/">Terbuang Dalam Waktu: Musik Karya</a>
+                                <a href="projects/child-art-therapy/">Child Art: Therapy Book</a>
+                                <a href="projects/shaak-ikan-hiu-makan-tomat/">SHAAK: Ikan Hiu Makan Tomat</a>
+                                <a href="projects/">Lihat Arsip Proyek Lengkap</a>
+                            </nav>
+
+                        </div>
+                    </div>
+
+                    <!-- Subtle Drag Hint -->
+                    <div class="reel-drag-hint" id="reel-drag-hint" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67" />
+                        </svg>
+                        <span>Drag reel to rotate</span>
+                    </div>
+
+                </div>
+
+                <!-- Mobile Film Strip Selector (< 992px) -->
+                <div class="mobile-film-strip-section" id="mobile-film-strip-section"
+                    aria-label="Horizontal project film strip">
+                    <div class="mobile-strip-header">
+                        <span class="mobile-strip-title">Browse Archive (7 Projects)</span>
+                        <span class="mobile-strip-counter" id="mobile-strip-counter">01 / 07</span>
+                    </div>
+                    <div class="mobile-film-strip-track" id="mobile-film-strip-track" role="tablist">
+                        <!-- 7 mobile film cards injected by JS -->
+                    </div>
+                </div>
+
+                <!-- Right: Project Preview Panel with Terracotta Backing -->
+                <div class="project-preview-panel-wrap">
+                    <div class="terracotta-panel" id="terracotta-panel">
+
+                        <!-- Top Navigation Control: Previous Project (Arrow Up) -->
+                        <button type="button" class="panel-arrow-btn panel-arrow-btn--prev" id="panel-btn-prev"
+                            aria-label="Previous project" title="Previous project">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="18 15 12 9 6 15"></polyline>
+                            </svg>
+                        </button>
+
+                        <!-- Deep Red Framed Preview Card (Clickable to open expanded modal) -->
+                        <article class="project-preview-card" id="project-preview-card" role="button" tabindex="0"
+                            aria-label="View expanded project details" aria-haspopup="dialog">
+
+                            <div class="preview-card-grid">
+
+                                <!-- Left Column: Artwork & Info -->
+                                <div class="preview-card-col-left">
+                                    <div class="preview-card-top-bar">
+                                        <div class="preview-badge-brand" id="preview-badge-brand">
+                                            <span class="brand-sparkle-dot"></span>
+                                            <span id="preview-brand-tag">Jakarta Fair</span>
+                                        </div>
+                                        <span class="preview-counter-tag" id="preview-counter-tag">01 / 07</span>
+                                    </div>
+
+                                    <div class="preview-card-heading-box">
+                                        <h3 class="preview-title" id="preview-title">
+                                            Ayo kita ke Jakarta Fair
+                                        </h3>
+                                        <p class="preview-dates" id="preview-dates">19 Juni – 13 Juli 2026</p>
+                                        <p class="preview-location" id="preview-location">Arena JIExpo Kemayoran,
+                                            Jakarta Pusat</p>
+                                    </div>
+
+                                    <div class="preview-artwork-frame">
+                                        <img src="asset/image/PROJECTS/PROJECT-1/PROJECT-1-THUMB.png"
+                                            alt="Identitas visual Jakarta Fair 2026 dengan logo 3D perayaan warna-warni di area JIExpo Kemayoran"
+                                            class="preview-artwork-image" id="preview-artwork-image" width="480"
+                                            height="320" loading="lazy" decoding="async" />
+                                    </div>
+                                </div>
+
+                                <!-- Right Column: Deskripsi Karya -->
+                                <div class="preview-card-col-right">
+                                    <div class="preview-editorial-header">
+                                        <h4 class="preview-editorial-title">Deskripsi Karya</h4>
+                                        <span class="preview-editorial-line"></span>
+                                    </div>
+
+                                    <p class="preview-description-body" id="preview-description-body">
+                                        Perancangan ulang identitas visual Jakarta Fair 2026 untuk membangun citra
+                                        acara yang lebih modern, dinamis, dan dekat dengan masyarakat.
+                                    </p>
+
+                                    <div class="preview-meta-details" id="preview-meta-details"
+                                        aria-label="Informasi ringkas proyek">
+                                        <div class="preview-meta-row preview-meta-row--split">
+                                            <div class="preview-meta-item">
+                                                <span class="preview-meta-label">CATEGORY</span>
+                                                <span class="preview-meta-value">Branding &amp; Visual Identity</span>
+                                            </div>
+                                            <div class="preview-meta-item preview-meta-item--year">
+                                                <span class="preview-meta-label">YEAR</span>
+                                                <span class="preview-meta-value">2026</span>
+                                            </div>
+                                        </div>
+                                        <div class="preview-meta-item">
+                                            <span class="preview-meta-label">ROLE</span>
+                                            <span class="preview-meta-value">Lead Identity Designer &amp;
+                                                Illustrator</span>
+                                        </div>
+                                        <div class="preview-meta-item">
+                                            <span class="preview-meta-label">DISCIPLINES</span>
+                                            <span class="preview-meta-value">Identitas Visual · Perancangan Tipografi ·
+                                                Sistem Grafis</span>
+                                        </div>
+                                        <div class="preview-meta-item">
+                                            <span class="preview-meta-label">DELIVERABLES</span>
+                                            <span class="preview-meta-value">Sistem Identitas Visual · Logo &amp;
+                                                Logotype · Elemen Grafis · Signage Acara · Media Promosi</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="preview-card-cta">
+                                        <a href="projects/jakarta-fair/" class="preview-cta-link" id="preview-cta-link"
+                                            aria-label="Explore case study of Jakarta Fair 2026">
+                                            <span class="preview-cta-text">Click to open full case study</span>
+                                            <span class="preview-cta-arrow">➔</span>
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Decorative tactile corner notches -->
+                            <div class="preview-card-corner preview-card-corner--tl"></div>
+                            <div class="preview-card-corner preview-card-corner--br"></div>
+                        </article>
+
+                        <!-- Bottom Navigation Control: Next Project (Arrow Down) -->
+                        <button type="button" class="panel-arrow-btn panel-arrow-btn--next" id="panel-btn-next"
+                            aria-label="Next project" title="Next project">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ==========================================================================
+               4. Project Detail Pop-up / Expanded Modal Dialog
+               ========================================================================== -->
+            <div id="project-modal" class="project-modal-backdrop" role="dialog" aria-modal="true"
+                aria-labelledby="modal-project-title" hidden>
+                <div class="project-modal-dialog" id="project-modal-dialog">
+
+                    <!-- Modal Top Control Bar -->
+                    <div class="modal-top-bar">
+                        <div class="modal-meta-pills">
+                            <span class="modal-pill modal-pill--counter" id="modal-counter">01 / 08</span>
+                            <span class="modal-pill modal-pill--category" id="modal-category">Branding & Visual
+                                Identity</span>
+                            <span class="modal-pill modal-pill--year" id="modal-year">2026</span>
+                        </div>
+
+                        <button type="button" class="modal-close-btn" id="modal-close-btn"
+                            aria-label="Close modal (Escape key)" title="Close (Esc)">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="6" x2="6" y2="18"></line>
+                                <line x1="6" y1="6" x2="18" y2="18"></line>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Modal Main Content (2 Columns) -->
+                    <div class="modal-body-content">
+
+                        <!-- Left Column: High-Res Gallery & Thumbnails -->
+                        <div class="modal-gallery-column">
+                            <div class="modal-image-display-frame">
+                                <button type="button" class="modal-img-arrow modal-img-arrow--prev"
+                                    id="modal-img-arrow-prev" aria-label="Previous image" title="Previous image (←)">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="15 18 9 12 15 6"></polyline>
+                                    </svg>
+                                </button>
+                                <img src="asset/image/PROJECTS/PROJECT-1/PROJECT-1-THUMB.png"
+                                    alt="Identitas visual Jakarta Fair 2026 dengan logo 3D perayaan warna-warni di area JIExpo Kemayoran"
+                                    class="modal-active-image" id="modal-active-image" width="600" height="450" loading="lazy" decoding="async" />
+                                <button type="button" class="modal-img-arrow modal-img-arrow--next"
+                                    id="modal-img-arrow-next" aria-label="Next image" title="Next image (→)">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9 18 15 12 9 6"></polyline>
+                                    </svg>
+                                </button>
+                                <div class="modal-image-caption" id="modal-image-caption">Jakarta Fair 2026 - Main
+                                    Identity & Thumbnail</div>
+                            </div>
+
+                            <!-- Bottom Gallery Thumbnails Row -->
+                            <div class="modal-thumbnails-track" id="modal-thumbnails-track" role="tablist"
+                                aria-label="Project images">
+                                <!-- Thumbnails injected by JS -->
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Case Study Editorial Information -->
+                        <div class="modal-info-column">
+                            <div class="modal-info-scroll-container">
+
+                                <h3 class="modal-heading-title" id="modal-project-title">Jakarta Fair 2026</h3>
+                                <p class="modal-heading-subtitle" id="modal-project-subtitle">Ayo kita ke Jakarta
+                                    Fair</p>
+
+                                <div class="modal-editorial-section">
+                                    <h4 class="modal-section-title">Deskripsi Karya</h4>
+                                    <p class="modal-full-description" id="modal-full-description">
+                                        Perancangan ulang identitas visual Jakarta Fair 2026 untuk membangun citra
+                                        acara yang lebih modern, dinamis, dan dekat dengan masyarakat. Identitas
+                                        baru memadukan tipografi yang tegas, warna-warna cerah, serta elemen grafis
+                                        yang terinspirasi dari suasana perayaan, hiburan, kuliner, dan keberagaman
+                                        budaya Jakarta. Seluruh elemen dikembangkan menjadi sebuah sistem visual
+                                        yang konsisten dan fleksibel untuk digunakan pada berbagai kebutuhan
+                                        komunikasi dan lingkungan acara.
+                                    </p>
+                                </div>
+
+                                <div class="modal-editorial-section">
+                                    <h4 class="modal-section-title">Tools & Disciplines</h4>
+                                    <div class="modal-tags-container" id="modal-tools-container">
+                                        <!-- Tags -->
+                                    </div>
+                                </div>
+
+                                <div class="modal-editorial-section">
+                                    <h4 class="modal-section-title">Key Deliverables</h4>
+                                    <div class="modal-tags-container" id="modal-deliverables-container">
+                                        <!-- Deliverables -->
+                                    </div>
+                                </div>
+
+                                <!-- Official External Entity Link (if applicable) -->
+                                <div class="modal-editorial-section modal-external-wrap" id="modal-external-wrap"
+                                    hidden>
+                                    <h4 class="modal-section-title">Official Source</h4>
+                                    <a href="#" target="_blank" rel="noopener noreferrer"
+                                        class="project-external-source-link" id="modal-external-link"></a>
+                                </div>
+
+                                <!-- Instagram Direct CTA Sticker -->
+                                <div class="modal-cta-box modal-cta-box--instagram">
+                                    <div class="modal-cta-washi" aria-hidden="true"></div>
+                                    <div class="modal-cta-content">
+                                        <span class="modal-cta-tag">✦ INSTAGRAM EXCLUSIVE</span>
+                                        <h5 class="modal-cta-heading">SEE IT IN ACTION ON MY FEED</h5>
+                                        <a href="https://www.instagram.com/laelputriydi/" target="_blank"
+                                            rel="noopener noreferrer" class="modal-btn-instagram"
+                                            id="modal-instagram-link">
+
+                                            <span class="btn-ig-text" id="modal-instagram-text">SEE MORE ON MY IG
+                                                ↗</span>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Email Collaboration CTA -->
+                                <div class="modal-cta-box modal-cta-box--collab">
+                                    <div class="modal-cta-content">
+                                        <span class="modal-cta-tag">LET'S WORK TOGETHER</span>
+                                        <a href="mailto:laelputriyadi18@gmail.com" class="modal-btn-email">
+                                            <span>LIKE WHAT YOU SEE? LET'S MAKE SOMETHING TOGETHER →</span>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Contextual Project Recommendations Section (Internal Project Discovery) -->
+                                <div class="modal-recommendation-section" id="modal-recommendation-section">
+                                    <!-- Injected dynamically by JS -->
+                                </div>
+                            </div>
+
+                            <!-- Modal Navigation Footer (Project Navigation) -->
+                            <div class="modal-footer-nav">
+                                <button type="button" class="modal-nav-button modal-nav-button--prev"
+                                    id="modal-nav-prev" aria-label="Previous project" title="Previous project">
+                                    ← Previous Project
+                                </button>
+                                <span class="modal-nav-indicator" id="modal-nav-indicator">Explore Other
+                                    Projects</span>
+                                <button type="button" class="modal-nav-button modal-nav-button--next"
+                                    id="modal-nav-next" aria-label="Next project" title="Next project">
+                                    Next Project →
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Content Container for Remaining Portfolio Sections -->
+        <div class="main-content">
+            <section id="derby" class="portfolio-section derby-section" aria-label="Mini Game Lael's Derby">
+                <!-- Scrapbook Background Accents -->
+                <div class="derby-bg-decor" aria-hidden="true">
+                    <div class="derby-bg-tape derby-bg-tape--top-left"></div>
+                    <div class="derby-bg-tape derby-bg-tape--top-right"></div>
+                    <div class="derby-bg-stamp derby-bg-stamp--1">DERBY RACING CLUB · 1994</div>
+                    <div class="derby-bg-stamp derby-bg-stamp--2">OFFICIAL SCRAPBOOK ENTRY</div>
+                </div>
+
+                <!-- Master Game Wrapper (Arcade Poster Card) -->
+                <div class="derby-game-frame" id="derbyGameFrame">
+                    <!-- Scalloped Paper Header Banner -->
+                    <div class="derby-frame-banner">
+                        <div class="derby-badge-event">
+                            <span>LAEL'S DERBY ARCADE · PACUAN KUDA</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div class="derby-trophy-pill" title="Total Koleksi Piala">
+                                <span>★</span>
+                                <span id="derbyHeaderTrophyCount">0</span>
+                            </div>
+                            <button type="button" class="derby-audio-toggle" id="derbyAudioToggle"
+                                aria-label="Toggle retro sounds">
+                                <span id="derbyAudioIcon">AUDIO: ON</span>
+                                <span id="derbyAudioText">SUARA: NYALA</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 1: WELCOME / MAIN MENU -->
+                    <div class="derby-screen derby-screen--menu is-active" id="derbyScreenMenu">
+                        <div class="derby-menu-card">
+                            <div class="derby-poster-badge">★ PIALA GRAND DERBY ★</div>
+                            <h2 class="derby-screen-title">LAEL'S DERBY</h2>
+                            <div class="derby-screen-subtitle">SIAP, BERSEDIA, LARI! · ARCADE PACUAN KUDA KLASIK</div>
+
+                            <!-- Active Horse Pill -->
+                            <div class="derby-menu-active-horse-pill" id="derbyMenuActiveHorsePill">
+                                <span class="derby-pill-dot">●</span>
+                                <span>KUDA AKTIF: <strong>Rose</strong> (Kuda Rakyat)</span>
+                            </div>
+
+                            <!-- Hero Illustration -->
+                            <div class="derby-hero-illustration" id="derbyHeroIllustration" aria-hidden="true">
+                                <!-- Populated dynamically by derby.js -->
+                            </div>
+
+                            <!-- Trophy Counter Banner -->
+                            <div class="derby-menu-trophy-banner">
+                                <svg class="derby-trophy-mini-svg" viewBox="0 0 100 110" aria-hidden="true">
+                                    <path d="M 28,20 C 28,54 38,69 50,69 C 62,69 72,54 72,20 Z" fill="#F4D35E"
+                                        stroke="#232720" stroke-width="3" />
+                                    <ellipse cx="50" cy="20" rx="22" ry="5.5" fill="#FFF3A8" stroke="#232720"
+                                        stroke-width="2.5" />
+                                    <path
+                                        d="M 50,33 L 52.5,40 L 60,40 L 54,44.5 L 56.5,51.5 L 50,47 L 43.5,51.5 L 46,44.5 L 40,40 L 47.5,40 Z"
+                                        fill="#AF1F24" stroke="#232720" stroke-width="1.2" />
+                                </svg>
+                                <div class="derby-menu-trophy-info">
+                                    <span class="derby-menu-trophy-label">KOLEKSI PIALAMU</span>
+                                    <span class="derby-menu-trophy-count"><span id="derbyMenuTrophies">0</span> Piala
+                                        Emas</span>
+                                </div>
+                            </div>
+
+                            <div class="derby-menu-features">
+                                <div class="derby-menu-feat-item">
+                                    4 Kuda Koleksi
+                                </div>
+                                <div class="derby-menu-feat-item">
+                                    <span>⏱️</span> Balapan 15–20 Detik
+                                </div>
+                                <div class="derby-menu-feat-item">
+                                    <span>⌨️</span> Spasi / Sentuh Layar
+                                </div>
+                                <div class="derby-menu-feat-item">
+                                    Buka Kuda & Jurus
+                                </div>
+                            </div>
+
+                            <p class="derby-menu-instruction">
+                                Pacu kudamu secepat kilat, kumpulkan piala emas dari setiap kemenangan, dan buka kuda
+                                ajaib dengan kemampuan luar biasa!
+                            </p>
+
+                            <div class="derby-menu-actions-stack">
+                                <button type="button" class="derby-btn derby-btn-primary" id="derbyBtnMenuStart"
+                                    style="width: 100%;">
+                                    <span>MULAI BALAPAN!</span>
+                                    <span>➔</span>
+                                </button>
+                                <div class="derby-menu-subactions-row">
+                                    <button type="button" class="derby-btn derby-btn-secondary" id="derbyBtnMenuStable"
+                                        style="flex: 1;">
+                                        <span>KANDANG KUDAKU</span>
+                                    </button>
+                                    <button type="button" class="derby-btn derby-btn-secondary"
+                                        id="derbyBtnMenuTrophies" style="flex: 1;">
+                                        <span>KOLEKSI PIALAKU</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 2: KANDANG KUDAKU (Horse Collection & Stable) -->
+                    <div class="derby-screen derby-screen--stable" id="derbyScreenStable">
+                        <h2 class="derby-screen-title">KANDANG KUDAKU</h2>
+                        <div class="derby-screen-subtitle">PILIH KUDA ANDALANMU & JELAJAHI KEMAMPUAN KHUSUS</div>
+
+                        <div class="derby-stable-layout">
+                            <div class="derby-stable-header-bar">
+                                <div class="derby-stable-trophy-status" id="derbyStableTrophyStatus">
+                                    TOTAL PIALAMU: 0
+                                </div>
+                                <div
+                                    style="font-family: var(--font-family-primary, 'Space Mono', monospace); font-size: 0.72rem; color: #555e50;">
+                                    Menangkan piala emas untuk membuka kuda baru!
+                                </div>
+                            </div>
+
+                            <!-- 4 Horse Collection Cards Grid -->
+                            <div class="derby-horses-grid" id="derbyHorsesGrid">
+                                <!-- Populated dynamically by derby.js: Rose, Lily, Lavender, Peony -->
+                            </div>
+
+                            <!-- Live Selected Horse Interactive Preview Box -->
+                            <div class="derby-stable-preview-box">
+                                <div class="derby-preview-left">
+                                    <div class="derby-preview-stage" id="derbyPreviewAvatarStage">
+                                        <!-- Injected dynamically -->
+                                    </div>
+                                    <div class="derby-preview-info">
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <h3 class="derby-preview-title" id="derbyPreviewTitle">Rose</h3>
+                                            <span class="derby-card-rarity derby-rarity--rakyat"
+                                                id="derbyPreviewRarity">Kuda Rakyat</span>
+                                        </div>
+                                        <div id="derbyPreviewAbilityTag" class="derby-ability-tags"
+                                            style="justify-content: flex-start; margin: 2px 0;"></div>
+                                        <p class="derby-preview-desc" id="derbyPreviewDesc">Kuda pertama yang siap
+                                            menemanimu berpetualang!</p>
+                                        <div class="derby-preview-actions">
+                                            <button type="button" class="derby-demo-btn" id="derbyBtnPreviewDemo"
+                                                style="display: none;">
+                                                ✨ Coba Kemampuan
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Jockey Input Box -->
+                                <div class="derby-jockey-box" style="margin: 0; max-width: 260px;">
+                                    <label class="derby-jockey-label" for="derbyJockeyInput">
+                                        <span>NAMA JOKI:</span>
+                                    </label>
+                                    <input type="text" id="derbyJockeyInput" class="derby-jockey-input" maxlength="15"
+                                        value="Lael" autocomplete="off" />
+                                </div>
+                            </div>
+
+                            <!-- Actions -->
+                            <div class="derby-select-actions">
+                                <button type="button" class="derby-btn derby-btn-secondary" id="derbyBtnStableBack">
+                                    <span>◀ KEMBALI</span>
+                                </button>
+                                <button type="button" class="derby-btn derby-btn-primary" id="derbyBtnStableRace">
+                                    <span>MULAI BALAPAN!</span>
+                                    <span>➔</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 3: KOLEKSI PIALAKU (Trophy Collection Cabinet) -->
+                    <div class="derby-screen derby-screen--trophies" id="derbyScreenTrophies">
+                        <h2 class="derby-screen-title">KOLEKSI PIALAKU</h2>
+                        <div class="derby-screen-subtitle">REKAM JEJAK PRESTASI & LEMARI PIALA EMAS</div>
+
+                        <div class="derby-trophies-layout">
+                            <!-- Top Hero Showcase -->
+                            <div class="derby-trophy-top-hero">
+                                <div class="derby-trophy-hero-svg">
+                                    <svg viewBox="0 0 100 110" width="90" height="100">
+                                        <path d="M 26,94 L 74,94 L 78,106 L 22,106 Z" fill="#C98266" stroke="#232720"
+                                            stroke-width="2.5" />
+                                        <path d="M 44,70 L 56,70 L 54,85 L 46,85 Z" fill="#E6B828" stroke="#232720"
+                                            stroke-width="2" />
+                                        <path d="M 28,20 C 28,54 38,69 50,69 C 62,69 72,54 72,20 Z" fill="#F4D35E"
+                                            stroke="#232720" stroke-width="3" />
+                                        <ellipse cx="50" cy="20" rx="22" ry="5.5" fill="#FFF3A8" stroke="#232720"
+                                            stroke-width="2.5" />
+                                        <path
+                                            d="M 50,33 L 52.5,40 L 60,40 L 54,44.5 L 56.5,51.5 L 50,47 L 43.5,51.5 L 46,44.5 L 40,40 L 47.5,40 Z"
+                                            fill="#AF1F24" stroke="#232720" stroke-width="1.2" />
+                                    </svg>
+                                </div>
+                                <div class="derby-trophy-hero-text">
+                                    <span class="derby-trophy-hero-count" id="derbyTrophyHeroCount">0</span>
+                                    <span class="derby-trophy-hero-label">TOTAL PIALA DIMENANGKAN</span>
+                                </div>
+                            </div>
+
+                            <!-- Next Unlock Progress Card -->
+                            <div class="derby-progress-card">
+                                <h3 class="derby-progress-msg" id="derbyProgressMsg">Yuk, menangkan balapan pertamamu!
+                                </h3>
+                                <div class="derby-progress-track">
+                                    <div class="derby-progress-fill" id="derbyProgressFill" style="width: 0%;"></div>
+                                </div>
+                                <div class="derby-progress-numbers" id="derbyProgressNumbers">0 / 20 Piala Menuju Kuda
+                                    Dewa</div>
+                            </div>
+
+                            <!-- Physical Trophy Cabinet -->
+                            <div class="derby-trophy-cabinet">
+                                <span class="derby-cabinet-title">LEMARI PIALA EMAS</span>
+                                <div class="derby-trophy-grid" id="derbyTrophyCabinetGrid">
+                                    <!-- Injected dynamically by derby.js -->
+                                </div>
+                            </div>
+
+                            <!-- Match Statistics Grid -->
+                            <div class="derby-stats-grid">
+                                <div class="derby-stat-box">
+                                    <div class="derby-stat-box-val" id="derbyStatPlayed">0</div>
+                                    <div class="derby-stat-box-label">Total Balapan</div>
+                                </div>
+                                <div class="derby-stat-box">
+                                    <div class="derby-stat-box-val" id="derbyStatWon">0</div>
+                                    <div class="derby-stat-box-label">Kemenangan</div>
+                                </div>
+                                <div class="derby-stat-box">
+                                    <div class="derby-stat-box-val" id="derbyStatWinRate">0%</div>
+                                    <div class="derby-stat-box-label">Rasio Menang</div>
+                                </div>
+                            </div>
+
+                            <!-- Actions -->
+                            <div class="derby-select-actions">
+                                <button type="button" class="derby-btn derby-btn-secondary" id="derbyBtnTrophiesBack">
+                                    <span>◀ MENU UTAMA</span>
+                                </button>
+                                <button type="button" class="derby-btn derby-btn-primary" id="derbyBtnTrophiesToStable">
+                                    <span>KANDANG KUDAKU ➔</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 4: THE RACE -->
+                    <div class="derby-screen derby-screen--race" id="derbyScreenRace">
+                        <div class="derby-race-layout">
+                            <!-- HUD Header: Position, Timer, Stamina -->
+                            <div class="derby-race-hud">
+                                <div class="derby-hud-item">
+                                    <span class="derby-hud-label">POSISI</span>
+                                    <span class="derby-hud-rank" id="derbyHudRank">Ke-1</span>
+                                </div>
+                                <div class="derby-hud-item">
+                                    <span class="derby-hud-label">WAKTU</span>
+                                    <span class="derby-hud-value" id="derbyHudTimer">00.00s</span>
+                                </div>
+                                <div class="derby-hud-item derby-stamina-wrap">
+                                    <span class="derby-hud-label">STAMINA</span>
+                                    <div class="derby-stamina-meter">
+                                        <div class="derby-stamina-bar" id="derbyStaminaBar" style="width: 100%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2D Horizontal Side-View Turf Arena -->
+                            <div class="derby-arena" id="derbyArena">
+                                <div class="derby-fence-rail"></div>
+                                <div class="derby-lanes" id="derbyLanes"></div>
+                                <div class="derby-finish-line">
+                                    <span class="derby-finish-flag">FINIS</span>
+                                </div>
+                                <div class="derby-fence-rail derby-fence-rail--bottom"></div>
+                                <div class="derby-countdown-overlay" id="derbyCountdownOverlay">
+                                    <span class="derby-countdown-number" id="derbyCountdownNumber">3</span>
+                                </div>
+                            </div>
+
+                            <!-- Race Controls & Hint Bar -->
+                            <div class="derby-race-controls">
+                                <div class="derby-controls-hint">
+                                    <span>KONTROL:</span>
+                                    Tekan <span class="derby-keycap">SPASI</span> / <span class="derby-keycap">A</span>
+                                    / <span class="derby-keycap">D</span> Pacu, <span class="derby-keycap">W</span>
+                                    Jurus Khusus!
+                                </div>
+                                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+                                    <!-- In-Race Special Ability Button -->
+                                    <button type="button" class="derby-ability-btn" id="derbyBtnAbility"
+                                        style="display: none;">
+                                        <div class="derby-ability-cooldown-fill" id="derbyBtnAbilityCooldown"></div>
+                                        <span class="derby-ability-text">LOMPAT! [W]</span>
+                                    </button>
+                                    <!-- Big Arcade Pacu Button -->
+                                    <button type="button" class="derby-accel-btn" id="derbyBtnAccel">
+                                        <span class="derby-accel-icon">▲</span>
+                                        <span>PACU!</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SCREEN 5: RACE RESULTS -->
+                    <div class="derby-screen derby-screen--results" id="derbyScreenResults">
+                        <div class="derby-results-layout">
+                            <h2 class="derby-screen-title">BALAPAN SELESAI!</h2>
+                            <div class="derby-screen-subtitle">SERTIFIKAT RESMI SCRAPBOOK DERBY</div>
+
+                            <div class="derby-certificate">
+                                <canvas class="derby-confetti-canvas" id="derbyConfettiCanvas"></canvas>
+                                <div class="derby-winner-badge" id="derbyResultBadge">★ JUARA DERBY ★</div>
+                                <h3 class="derby-winner-headline" id="derbyResultHeadline">YEAY! KAMU MENANG!</h3>
+                                <p class="derby-result-msg" id="derbyResultMsg">SATU PIALA UNTUKMU!</p>
+
+                                <!-- Big Golden Trophy Award Animation Box -->
+                                <div class="derby-trophy-celebrate-box" id="derbyTrophyCelebrateBox"
+                                    style="display: none;">
+                                    <!-- Injected dynamically on win -->
+                                </div>
+
+                                <div class="derby-leaderboard" id="derbyLeaderboard">
+                                    <!-- Injected dynamically -->
+                                </div>
+                            </div>
+
+                            <div class="derby-results-actions">
+                                <button type="button" class="derby-btn derby-btn-primary" id="derbyBtnPlayAgain">
+                                    <span>BALAPAN LAGI ↺</span>
+                                </button>
+                                <button type="button" class="derby-btn derby-btn-secondary" id="derbyBtnResultsStable">
+                                    <span>KANDANG KUDAKU</span>
+                                </button>
+                                <button type="button" class="derby-btn derby-btn-secondary" id="derbyBtnResultsMenu">
+                                    <span>MENU UTAMA</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CELEBRATORY HORSE UNLOCK NOTIFICATION MODAL -->
+                <div class="derby-unlock-modal" id="derbyUnlockModal" role="dialog" aria-modal="true"
+                    aria-labelledby="derbyUnlockHeadline">
+                    <div class="derby-unlock-card">
+                        <h2 class="derby-unlock-headline" id="derbyUnlockHeadline">SELAMAT!</h2>
+                        <div class="derby-unlock-rarity-badge" id="derbyUnlockRarityBadge">KUDA ELIT SUDAH TERBUKA!
+                        </div>
+                        <div class="derby-unlock-avatar-wrap" id="derbyUnlockAvatarWrap">
+                            <!-- Avatar SVG -->
+                        </div>
+                        <h3 class="derby-unlock-name" id="derbyUnlockName">Kenalan dengan Lily!</h3>
+                        <p class="derby-unlock-desc" id="derbyUnlockDesc"></p>
+                        <button type="button" class="derby-btn derby-btn-primary" id="derbyBtnUnlockDismiss">
+                            <span>LIHAT KUDAKU!</span>
+                            <span>➔</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <!-- ==========================================================================
+               5. Contact Section: Lael's Scrapbook Final Page ("Mau ngobrol?")
+               ========================================================================== -->
+            <section id="contact" class="portfolio-section contact-section"
+                aria-label="Kontak Lael — Halaman Terakhir Scrapbook">
+                <!-- Floating Scrapbook Doodles & Accents -->
+                <div class="contact-doodle contact-doodle--star1" aria-hidden="true">✦</div>
+                <div class="contact-doodle contact-doodle--star2" aria-hidden="true">★</div>
+                <div class="contact-doodle contact-doodle--heart1" aria-hidden="true">♥</div>
+                <div class="contact-doodle contact-doodle--sparkle" aria-hidden="true">✧</div>
+                <div class="contact-doodle contact-doodle--horse" aria-hidden="true" title="Horse from Lael's Derby">
+                </div>
+
+                <div class="contact-stage-wrapper">
+
+                    <!-- HERO: Playful Scrapbook Greeting -->
+                    <div class="contact-hero-area">
+                        <!-- Scrapbook Top Badge -->
+                        <div class="contact-scrap-badge" aria-hidden="true">
+                            <span>Sudah di akhir Perjalanan</span>
+                        </div>
+
+                        <div class="contact-hero-heading-wrap">
+                            <!-- Washi tape decoration on title -->
+                            <div class="washi-tape washi-tape--hero-left" aria-hidden="true"></div>
+                            <h2 class="contact-hero-title" id="contact-title">Mau ngobrol?</h2>
+                            <div class="washi-tape washi-tape--hero-right" aria-hidden="true"></div>
+                        </div>
+
+                        <p class="contact-hero-subtitle">
+                            Makasih ya udah main-main di dunia kecilku.
+                        </p>
+
+                        <!-- Tiny sticky note doodle -->
+                        <div class="contact-mini-note" aria-hidden="true">
+                            <span class="mini-note-text">jangan buru-buru pergi dulu ya!</span>
+                        </div>
+                    </div>
+
+                    <!-- TWO INTERACTIVE CONTACT CARDS (Compact Landscape Postcards) -->
+                    <div class="contact-cards-grid">
+
+                        <!-- CARD 1: KIRIM SURAT (Interactive Letter Postcard) -->
+                        <article class="contact-card contact-card--letter" id="contactEmailCard" role="button"
+                            tabindex="0" aria-label="Buka formulir untuk menulis surat ke Lael">
+                            <!-- Top Washi Tape Pin -->
+                            <div class="card-washi card-washi--top-left" aria-hidden="true"></div>
+
+                            <!-- Postage Stamp Accent -->
+                            <div class="card-stamp-accent" aria-hidden="true">
+                                <img src="asset/image/HOME-PAGE/home_page1_element-07.png" alt=""
+                                    class="card-stamp-img" loading="lazy" decoding="async" />
+                                <span class="card-postmark">LAEL POST</span>
+                            </div>
+
+                            <div class="contact-card-content">
+                                <div class="contact-card-header">
+                                    <h3 class="contact-card-title">
+                                        <span>KIRIM SURAT</span>
+                                        <span class="card-title-emoji" aria-hidden="true">✉️</span>
+                                    </h3>
+                                </div>
+
+                                <p class="contact-card-desc">
+                                    Punya proyek, ide, atau sekadar mau ngobrol?
+                                </p>
+
+                                <div class="contact-card-footer">
+                                    <button type="button" class="contact-action-trigger" tabindex="-1">
+                                        <span>Klik untuk menulis surat</span>
+                                        <span aria-hidden="true">→</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- CARD 2: MAMPIR KE IG (Instagram Postcard) -->
+                        <article class="contact-card contact-card--instagram" id="contactIgCard" role="button"
+                            tabindex="0" aria-label="Kunjungi profil Instagram Lael @laelputriydi">
+                            <!-- Top Washi Tape Pin -->
+                            <div class="card-washi card-washi--top-right" aria-hidden="true"></div>
+
+                            <!-- Decorative Tiny Camera & Star Doodles -->
+                            <div class="card-doodle-accent" aria-hidden="true">
+                                <img src="asset/image/HOME-PAGE/home_page1_element-19.png" alt=""
+                                    class="card-camera-doodle" loading="lazy" decoding="async" />
+                                <span class="card-sparkle-doodle">✦</span>
+                            </div>
+
+                            <div class="contact-card-content">
+                                <div class="contact-card-header">
+                                    <h3 class="contact-card-title">
+                                        <span>MAMPIR KE IG</span>
+
+                                    </h3>
+                                </div>
+
+                                <div class="contact-card-text-group">
+                                    <p class="contact-card-desc">Mau lihat keseharianku?</p>
+                                    <p class="contact-card-sub">Mampir juga ke Instagramku!</p>
+                                </div>
+
+                                <div class="contact-card-footer contact-card-footer--ig">
+                                    <span class="contact-ig-handle">@laelputriydi</span>
+                                    <a href="https://www.instagram.com/laelputriydi/" target="_blank"
+                                        rel="noopener noreferrer" class="contact-btn-ig"
+                                        aria-label="Buka profil Instagram @laelputriydi di tab baru">
+                                        <span>KE INSTAGRAM</span>
+                                        <span aria-hidden="true">→</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <!-- PANTUN SECTION: Handwritten Scrapbook Note -->
+                    <div class="contact-pantun-wrapper">
+                        <!-- Floral clip pinned to top -->
+                        <div class="pantun-paper-card">
+                            <div class="card-washi card-washi--pantun" aria-hidden="true"></div>
+
+                            <div class="pantun-header-row" aria-hidden="true">
+                                <span class="pantun-flower-icon">✿</span>
+                                <span class="pantun-badge">CATATAN KECIL</span>
+                                <span class="pantun-flower-icon">✿</span>
+                            </div>
+
+                            <blockquote class="pantun-quote">
+                                <p class="pantun-line">“Naik kuda membawa bunga,</p>
+                                <p class="pantun-line">berlari kecil mengejar mentari.</p>
+                                <p class="pantun-line">Terima kasih sudah ikut bermain bersama,</p>
+                                <p class="pantun-line">sampai jumpa di petualangan berikutnya!”</p>
+                            </blockquote>
+
+                            <div class="pantun-signature">
+                                <span>— Lael</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LAEL'S DERBY EASTER EGG: Miniature Racing Ticket -->
+                    <div class="contact-derby-easter-egg" aria-label="Lael's Derby Easter Egg">
+                        <div class="derby-ticket-card">
+                            <div class="ticket-perforations ticket-perforations--top" aria-hidden="true"></div>
+                            <div class="ticket-body">
+                                <div class="ticket-left">
+                                    <span class="ticket-trophy" aria-hidden="true">★</span>
+                                    <div class="ticket-info">
+                                        <span class="ticket-badge">LAEL’S DERBY · TICKET #001</span>
+                                        <p class="ticket-slogan">“udah sampai garis finish!”</p>
+                                        <span class="ticket-sub">Koleksi Kuda Bunga: Rose, Lily &amp; Lavender</span>
+                                    </div>
+                                </div>
+                                <div class="ticket-right">
+                                    <a href="derby.html" class="derby-replay-btn" aria-label="Main Balapan Derby Lagi">
+                                        <span>BALAPAN LAGI?</span>
+                                        <span aria-hidden="true">↺</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ticket-perforations ticket-perforations--bottom" aria-hidden="true"></div>
+                        </div>
+                    </div>
+
+                    <!-- FINAL CLOSING: Warm Handwritten Scrapbook Farewell -->
+                    <div class="contact-final-closing" aria-label="Penutup Scrapbook">
+                        <div class="closing-sparkle-row" aria-hidden="true">
+                            <span>✨</span>
+                            <span>✿</span>
+                            <span>✨</span>
+                        </div>
+                        <h3 class="closing-main-text">Sampai ketemu lagi!</h3>
+                        <p class="closing-sub-text">jangan lupa mampir lagi ya</p>
+                        <div class="closing-doodle-line" aria-hidden="true"></div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ==========================================================================
+       Digital Letter Modal: Interactive Email Composer for Lael
+       ========================================================================== -->
+    <div class="letter-modal-overlay" id="letterModalOverlay" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="letterModalTitle">
+        <div class="letter-modal-backdrop" id="letterModalBackdrop" tabindex="-1"></div>
+        <div class="letter-modal-paper" id="letterModalPaper">
+            <!-- Decorative washi tape strips on modal -->
+            <div class="modal-washi modal-washi--top" aria-hidden="true"></div>
+
+            <!-- Vintage stamp accent on top-right -->
+            <div class="modal-stamp-accent" aria-hidden="true">
+                <img src="asset/image/HOME-PAGE/home_page1_element-07.png" alt="" class="modal-stamp-img" loading="lazy" decoding="async" />
+                <span class="modal-stamp-postmark">LAEL POST</span>
+            </div>
+
+            <!-- Close Button (×) -->
+            <button type="button" class="letter-modal-close" id="letterModalClose" aria-label="Tutup surat">
+                <span aria-hidden="true">×</span>
+            </button>
+
+            <!-- Modal Header -->
+            <div class="letter-modal-header">
+                <h3 class="letter-modal-title" id="letterModalTitle">Untuk Lael</h3>
+                <p class="letter-modal-subtitle">Tulis suratmu di bawah, lalu klik kirim untuk membuka aplikasi emailmu.
+                </p>
+            </div>
+
+            <!-- Modal Form -->
+            <form class="letter-modal-form" id="letterModalForm">
+                <div class="letter-field-row">
+                    <label for="letterSender" class="letter-label">Dari:</label>
+                    <input type="text" id="letterSender" class="letter-input" placeholder="Nama atau email kamu..." />
+                </div>
+
+                <div class="letter-field-row">
+                    <label for="letterCc" class="letter-label">CC:</label>
+                    <input type="email" id="letterCc" class="letter-input" placeholder="email@contoh.com (opsional)" />
+                </div>
+
+                <div class="letter-field-row">
+                    <label for="letterSubject" class="letter-label">Subjek:</label>
+                    <input type="text" id="letterSubject" class="letter-input"
+                        placeholder="Surat dari pengunjung portfolio Lael" />
+                </div>
+
+                <div class="letter-field-group">
+                    <label for="letterMessage" class="letter-label">Isi surat:</label>
+                    <textarea id="letterMessage" class="letter-textarea" rows="6"
+                        placeholder="Halo Lael, aku mau ngobrol tentang..."></textarea>
+                </div>
+
+                <div class="letter-modal-footer">
+                    <button type="submit" class="letter-submit-btn" id="letterSubmitBtn">
+                        <span>KIRIM SURAT →</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       Minimal Scrapbook Footer
+       ========================================================================== -->
+    <footer class="portfolio-footer" role="contentinfo" aria-label="Situs Footer">
+        <div class="footer-container">
+            <p class="footer-copy">© 2026 Lael Putriyadi</p>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/laelputriydi/" target="_blank" rel="noopener noreferrer"
+                    class="footer-link">Instagram</a>
+                <span class="footer-sep" aria-hidden="true">·</span>
+                <a href="mailto:laelputriyadi18@gmail.com" class="footer-link">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="asset/js/music.js"></script>
+    <script src="asset/js/derby.js"></script>
+    <script src="asset/js/main.js"></script>
+    <script src="asset/js/cursor.js"></script>
+</body>
+
+</html>
